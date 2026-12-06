@@ -1,0 +1,17 @@
+match_field,match_value,org_label,sector,tier,note
+department_code,NN,NASA,civil,core,All NASA centers and HQ
+agency_subelement_code,AF4G,United States Space Force,defense,core,
+agency_subelement_code,AF4F,HQ US Space Force,defense,core,
+agency_subelement_code,AF6S,Space Systems Command,defense,core,
+agency_subelement_code,AF6T,Space Training and Readiness Command,defense,core,
+agency_subelement_code,AF6D,Space Development Agency,defense,core,
+agency_subelement_code,AF6F,United States Space Force Forces,defense,core,
+agency_subelement_code,AF6K,United States Space Force Components,defense,core,
+agency_subelement_code,AF6E,Space Force Service Wide Support Activities,defense,core,
+agency_subelement_code,AF6N,National Space Intelligence Center,defense,core,
+agency_subelement_code,DD82,National Reconnaissance Office,intel,core,Appears under DoD agencies
+agency_subelement_code,AF4S,US Space Command (Air Force element),defense,combatant_command,Space-related combatant command; may not capture every USSPACECOM civilian
+agency_subelement_code,AF40,National Air and Space Intelligence Center,defense,adjacent,Air and space intelligence; not space-only
+agency_subelement_code,DD27,Missile Defense Agency,defense,adjacent,Missile defense; partly space-based sensing
+agency_subelement_code,ARSC,Army Space and Missile Defense Command,defense,adjacent,Army Space and Missile Defense Command; partly space-related; not used in the analysis
+agency_subelement_code,CM54,NOAA (whole agency),civil,adjacent,Includes non-space work; satellite offices not separable

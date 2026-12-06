@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+**/.DS_Store
+# raw OPM downloads are multi-GB
+data/opm/accessions/
+data/opm/employment/
+data/opm/separations/
+data/opm/employment_summary.csv
+.ipynb_checkpoints/
+*.pyc

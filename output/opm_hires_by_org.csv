@@ -1,0 +1,303 @@
+fiscal_year,space_org,space_sector,space_tier,stem_flag,value,definition,known_issue_months
+2022,NASA,civil,core,STEM,2,all_new_hires,
+2022,NASA,civil,core,non-STEM,1,all_new_hires,
+2022,United States Space Force Forces,defense,core,non-STEM,2,all_new_hires,
+2023,NASA,civil,core,STEM,16,all_new_hires,
+2023,NASA,civil,core,non-STEM,28,all_new_hires,
+2023,Space Systems Command,defense,core,non-STEM,1,all_new_hires,
+2023,United States Space Force,defense,core,non-STEM,1,all_new_hires,
+2023,United States Space Force Forces,defense,core,STEM,3,all_new_hires,
+2024,HQ US Space Force,defense,core,STEM,13,all_new_hires,
+2024,HQ US Space Force,defense,core,non-STEM,25,all_new_hires,
+2024,NASA,civil,core,STEM,485,all_new_hires,
+2024,NASA,civil,core,non-STEM,645,all_new_hires,
+2024,National Reconnaissance Office,intel,core,STEM,92,all_new_hires,
+2024,National Reconnaissance Office,intel,core,non-STEM,155,all_new_hires,
+2024,Space Development Agency,defense,core,STEM,11,all_new_hires,
+2024,Space Development Agency,defense,core,non-STEM,25,all_new_hires,
+2024,Space Systems Command,defense,core,STEM,131,all_new_hires,
+2024,Space Systems Command,defense,core,non-STEM,155,all_new_hires,
+2024,Space Training and Readiness Command,defense,core,STEM,10,all_new_hires,
+2024,Space Training and Readiness Command,defense,core,non-STEM,34,all_new_hires,
+2024,US Space Command (Air Force element),defense,combatant_command,STEM,34,all_new_hires,
+2024,US Space Command (Air Force element),defense,combatant_command,non-STEM,93,all_new_hires,
+2024,United States Space Force,defense,core,STEM,32,all_new_hires,
+2024,United States Space Force,defense,core,non-STEM,293,all_new_hires,
+2024,United States Space Force Components,defense,core,non-STEM,1,all_new_hires,
+2024,United States Space Force Forces,defense,core,STEM,92,all_new_hires,
+2024,United States Space Force Forces,defense,core,non-STEM,141,all_new_hires,
+2025,HQ US Space Force,defense,core,STEM,6,all_new_hires,
+2025,HQ US Space Force,defense,core,non-STEM,25,all_new_hires,
+2025,NASA,civil,core,STEM,309,all_new_hires,
+2025,NASA,civil,core,non-STEM,288,all_new_hires,
+2025,National Reconnaissance Office,intel,core,STEM,45,all_new_hires,
+2025,National Reconnaissance Office,intel,core,non-STEM,63,all_new_hires,
+2025,Space Development Agency,defense,core,STEM,5,all_new_hires,
+2025,Space Development Agency,defense,core,non-STEM,18,all_new_hires,
+2025,Space Force Service Wide Support Activities,defense,core,non-STEM,2,all_new_hires,
+2025,Space Systems Command,defense,core,STEM,51,all_new_hires,
+2025,Space Systems Command,defense,core,non-STEM,123,all_new_hires,
+2025,Space Training and Readiness Command,defense,core,STEM,12,all_new_hires,
+2025,Space Training and Readiness Command,defense,core,non-STEM,27,all_new_hires,
+2025,US Space Command (Air Force element),defense,combatant_command,STEM,25,all_new_hires,
+2025,US Space Command (Air Force element),defense,combatant_command,non-STEM,71,all_new_hires,
+2025,United States Space Force,defense,core,STEM,11,all_new_hires,
+2025,United States Space Force,defense,core,non-STEM,160,all_new_hires,
+2025,United States Space Force Components,defense,core,STEM,2,all_new_hires,
+2025,United States Space Force Components,defense,core,non-STEM,4,all_new_hires,
+2025,United States Space Force Forces,defense,core,STEM,34,all_new_hires,
+2025,United States Space Force Forces,defense,core,non-STEM,57,all_new_hires,
+2026,HQ US Space Force,defense,core,STEM,5,all_new_hires,202609
+2026,HQ US Space Force,defense,core,non-STEM,26,all_new_hires,202609
+2026,NASA,civil,core,STEM,3195,all_new_hires,202609
+2026,NASA,civil,core,non-STEM,1579,all_new_hires,202609
+2026,National Reconnaissance Office,intel,core,STEM,57,all_new_hires,202609
+2026,National Reconnaissance Office,intel,core,non-STEM,33,all_new_hires,202609
+2026,National Space Intelligence Center,defense,core,STEM,44,all_new_hires,202609
+2026,National Space Intelligence Center,defense,core,non-STEM,5,all_new_hires,202609
+2026,Space Development Agency,defense,core,STEM,8,all_new_hires,202609
+2026,Space Development Agency,defense,core,non-STEM,20,all_new_hires,202609
+2026,Space Force Service Wide Support Activities,defense,core,STEM,2,all_new_hires,202609
+2026,Space Force Service Wide Support Activities,defense,core,non-STEM,3,all_new_hires,202609
+2026,Space Systems Command,defense,core,STEM,68,all_new_hires,202609
+2026,Space Systems Command,defense,core,non-STEM,137,all_new_hires,202609
+2026,Space Training and Readiness Command,defense,core,STEM,15,all_new_hires,202609
+2026,Space Training and Readiness Command,defense,core,non-STEM,77,all_new_hires,202609
+2026,US Space Command (Air Force element),defense,combatant_command,STEM,8,all_new_hires,202609
+2026,US Space Command (Air Force element),defense,combatant_command,non-STEM,35,all_new_hires,202609
+2026,United States Space Force,defense,core,STEM,17,all_new_hires,202609
+2026,United States Space Force,defense,core,non-STEM,200,all_new_hires,202609
+2026,United States Space Force Components,defense,core,STEM,2,all_new_hires,202609
+2026,United States Space Force Components,defense,core,non-STEM,11,all_new_hires,202609
+2026,United States Space Force Forces,defense,core,STEM,51,all_new_hires,202609
+2026,United States Space Force Forces,defense,core,non-STEM,100,all_new_hires,202609
+2027,HQ US Space Force,defense,core,non-STEM,5,all_new_hires,202610
+2027,NASA,civil,core,STEM,436,all_new_hires,202610
+2027,NASA,civil,core,non-STEM,157,all_new_hires,202610
+2027,National Reconnaissance Office,intel,core,STEM,1,all_new_hires,202610
+2027,National Reconnaissance Office,intel,core,non-STEM,2,all_new_hires,202610
+2027,National Space Intelligence Center,defense,core,STEM,1,all_new_hires,202610
+2027,Space Development Agency,defense,core,STEM,1,all_new_hires,202610
+2027,Space Force Service Wide Support Activities,defense,core,non-STEM,5,all_new_hires,202610
+2027,Space Systems Command,defense,core,STEM,13,all_new_hires,202610
+2027,Space Systems Command,defense,core,non-STEM,20,all_new_hires,202610
+2027,Space Training and Readiness Command,defense,core,STEM,1,all_new_hires,202610
+2027,Space Training and Readiness Command,defense,core,non-STEM,11,all_new_hires,202610
+2027,US Space Command (Air Force element),defense,combatant_command,STEM,1,all_new_hires,202610
+2027,US Space Command (Air Force element),defense,combatant_command,non-STEM,8,all_new_hires,202610
+2027,United States Space Force,defense,core,STEM,3,all_new_hires,202610
+2027,United States Space Force,defense,core,non-STEM,32,all_new_hires,202610
+2027,United States Space Force Components,defense,core,STEM,1,all_new_hires,202610
+2027,United States Space Force Components,defense,core,non-STEM,4,all_new_hires,202610
+2027,United States Space Force Forces,defense,core,STEM,4,all_new_hires,202610
+2027,United States Space Force Forces,defense,core,non-STEM,19,all_new_hires,202610
+2022,NASA,civil,core,non-STEM,1,early_career_new_hires,
+2022,United States Space Force Forces,defense,core,non-STEM,2,early_career_new_hires,
+2023,NASA,civil,core,STEM,6,early_career_new_hires,
+2023,NASA,civil,core,non-STEM,10,early_career_new_hires,
+2023,Space Systems Command,defense,core,non-STEM,1,early_career_new_hires,
+2023,United States Space Force,defense,core,non-STEM,1,early_career_new_hires,
+2023,United States Space Force Forces,defense,core,STEM,2,early_career_new_hires,
+2024,HQ US Space Force,defense,core,STEM,11,early_career_new_hires,
+2024,HQ US Space Force,defense,core,non-STEM,12,early_career_new_hires,
+2024,NASA,civil,core,STEM,411,early_career_new_hires,
+2024,NASA,civil,core,non-STEM,520,early_career_new_hires,
+2024,National Reconnaissance Office,intel,core,STEM,72,early_career_new_hires,
+2024,National Reconnaissance Office,intel,core,non-STEM,127,early_career_new_hires,
+2024,Space Development Agency,defense,core,STEM,8,early_career_new_hires,
+2024,Space Development Agency,defense,core,non-STEM,15,early_career_new_hires,
+2024,Space Systems Command,defense,core,STEM,105,early_career_new_hires,
+2024,Space Systems Command,defense,core,non-STEM,102,early_career_new_hires,
+2024,Space Training and Readiness Command,defense,core,STEM,8,early_career_new_hires,
+2024,Space Training and Readiness Command,defense,core,non-STEM,21,early_career_new_hires,
+2024,US Space Command (Air Force element),defense,combatant_command,STEM,21,early_career_new_hires,
+2024,US Space Command (Air Force element),defense,combatant_command,non-STEM,71,early_career_new_hires,
+2024,United States Space Force,defense,core,STEM,26,early_career_new_hires,
+2024,United States Space Force,defense,core,non-STEM,229,early_career_new_hires,
+2024,United States Space Force Components,defense,core,non-STEM,1,early_career_new_hires,
+2024,United States Space Force Forces,defense,core,STEM,74,early_career_new_hires,
+2024,United States Space Force Forces,defense,core,non-STEM,105,early_career_new_hires,
+2025,HQ US Space Force,defense,core,STEM,1,early_career_new_hires,
+2025,HQ US Space Force,defense,core,non-STEM,11,early_career_new_hires,
+2025,NASA,civil,core,STEM,259,early_career_new_hires,
+2025,NASA,civil,core,non-STEM,234,early_career_new_hires,
+2025,National Reconnaissance Office,intel,core,STEM,32,early_career_new_hires,
+2025,National Reconnaissance Office,intel,core,non-STEM,45,early_career_new_hires,
+2025,Space Development Agency,defense,core,STEM,3,early_career_new_hires,
+2025,Space Development Agency,defense,core,non-STEM,13,early_career_new_hires,
+2025,Space Systems Command,defense,core,STEM,38,early_career_new_hires,
+2025,Space Systems Command,defense,core,non-STEM,83,early_career_new_hires,
+2025,Space Training and Readiness Command,defense,core,STEM,6,early_career_new_hires,
+2025,Space Training and Readiness Command,defense,core,non-STEM,13,early_career_new_hires,
+2025,US Space Command (Air Force element),defense,combatant_command,STEM,17,early_career_new_hires,
+2025,US Space Command (Air Force element),defense,combatant_command,non-STEM,38,early_career_new_hires,
+2025,United States Space Force,defense,core,STEM,8,early_career_new_hires,
+2025,United States Space Force,defense,core,non-STEM,108,early_career_new_hires,
+2025,United States Space Force Components,defense,core,STEM,1,early_career_new_hires,
+2025,United States Space Force Components,defense,core,non-STEM,1,early_career_new_hires,
+2025,United States Space Force Forces,defense,core,STEM,25,early_career_new_hires,
+2025,United States Space Force Forces,defense,core,non-STEM,35,early_career_new_hires,
+2026,HQ US Space Force,defense,core,STEM,2,early_career_new_hires,202609
+2026,HQ US Space Force,defense,core,non-STEM,5,early_career_new_hires,202609
+2026,NASA,civil,core,STEM,304,early_career_new_hires,202609
+2026,NASA,civil,core,non-STEM,662,early_career_new_hires,202609
+2026,National Reconnaissance Office,intel,core,STEM,8,early_career_new_hires,202609
+2026,National Reconnaissance Office,intel,core,non-STEM,8,early_career_new_hires,202609
+2026,National Space Intelligence Center,defense,core,STEM,29,early_career_new_hires,202609
+2026,Space Development Agency,defense,core,STEM,2,early_career_new_hires,202609
+2026,Space Development Agency,defense,core,non-STEM,5,early_career_new_hires,202609
+2026,Space Force Service Wide Support Activities,defense,core,STEM,1,early_career_new_hires,202609
+2026,Space Force Service Wide Support Activities,defense,core,non-STEM,2,early_career_new_hires,202609
+2026,Space Systems Command,defense,core,STEM,33,early_career_new_hires,202609
+2026,Space Systems Command,defense,core,non-STEM,65,early_career_new_hires,202609
+2026,Space Training and Readiness Command,defense,core,STEM,5,early_career_new_hires,202609
+2026,Space Training and Readiness Command,defense,core,non-STEM,22,early_career_new_hires,202609
+2026,US Space Command (Air Force element),defense,combatant_command,STEM,6,early_career_new_hires,202609
+2026,US Space Command (Air Force element),defense,combatant_command,non-STEM,10,early_career_new_hires,202609
+2026,United States Space Force,defense,core,STEM,6,early_career_new_hires,202609
+2026,United States Space Force,defense,core,non-STEM,98,early_career_new_hires,202609
+2026,United States Space Force Components,defense,core,STEM,1,early_career_new_hires,202609
+2026,United States Space Force Components,defense,core,non-STEM,5,early_career_new_hires,202609
+2026,United States Space Force Forces,defense,core,STEM,21,early_career_new_hires,202609
+2026,United States Space Force Forces,defense,core,non-STEM,43,early_career_new_hires,202609
+2027,HQ US Space Force,defense,core,non-STEM,2,early_career_new_hires,202610
+2027,NASA,civil,core,STEM,54,early_career_new_hires,202610
+2027,NASA,civil,core,non-STEM,28,early_career_new_hires,202610
+2027,Space Force Service Wide Support Activities,defense,core,non-STEM,3,early_career_new_hires,202610
+2027,Space Systems Command,defense,core,STEM,8,early_career_new_hires,202610
+2027,Space Systems Command,defense,core,non-STEM,6,early_career_new_hires,202610
+2027,Space Training and Readiness Command,defense,core,STEM,1,early_career_new_hires,202610
+2027,Space Training and Readiness Command,defense,core,non-STEM,4,early_career_new_hires,202610
+2027,US Space Command (Air Force element),defense,combatant_command,STEM,1,early_career_new_hires,202610
+2027,US Space Command (Air Force element),defense,combatant_command,non-STEM,3,early_career_new_hires,202610
+2027,United States Space Force,defense,core,STEM,3,early_career_new_hires,202610
+2027,United States Space Force,defense,core,non-STEM,16,early_career_new_hires,202610
+2027,United States Space Force Components,defense,core,non-STEM,3,early_career_new_hires,202610
+2027,United States Space Force Forces,defense,core,STEM,2,early_career_new_hires,202610
+2027,United States Space Force Forces,defense,core,non-STEM,5,early_career_new_hires,202610
+2022,NASA,civil,core,non-STEM,1,early_career_bachelors_plus,
+2022,United States Space Force Forces,defense,core,non-STEM,1,early_career_bachelors_plus,
+2023,NASA,civil,core,STEM,5,early_career_bachelors_plus,
+2023,NASA,civil,core,non-STEM,5,early_career_bachelors_plus,
+2024,HQ US Space Force,defense,core,STEM,6,early_career_bachelors_plus,
+2024,HQ US Space Force,defense,core,non-STEM,6,early_career_bachelors_plus,
+2024,NASA,civil,core,STEM,392,early_career_bachelors_plus,
+2024,NASA,civil,core,non-STEM,277,early_career_bachelors_plus,
+2024,National Reconnaissance Office,intel,core,STEM,63,early_career_bachelors_plus,
+2024,National Reconnaissance Office,intel,core,non-STEM,59,early_career_bachelors_plus,
+2024,Space Development Agency,defense,core,STEM,7,early_career_bachelors_plus,
+2024,Space Development Agency,defense,core,non-STEM,14,early_career_bachelors_plus,
+2024,Space Systems Command,defense,core,STEM,96,early_career_bachelors_plus,
+2024,Space Systems Command,defense,core,non-STEM,47,early_career_bachelors_plus,
+2024,Space Training and Readiness Command,defense,core,STEM,8,early_career_bachelors_plus,
+2024,Space Training and Readiness Command,defense,core,non-STEM,13,early_career_bachelors_plus,
+2024,US Space Command (Air Force element),defense,combatant_command,STEM,8,early_career_bachelors_plus,
+2024,US Space Command (Air Force element),defense,combatant_command,non-STEM,16,early_career_bachelors_plus,
+2024,United States Space Force,defense,core,STEM,21,early_career_bachelors_plus,
+2024,United States Space Force,defense,core,non-STEM,25,early_career_bachelors_plus,
+2024,United States Space Force Components,defense,core,non-STEM,1,early_career_bachelors_plus,
+2024,United States Space Force Forces,defense,core,STEM,45,early_career_bachelors_plus,
+2024,United States Space Force Forces,defense,core,non-STEM,29,early_career_bachelors_plus,
+2025,HQ US Space Force,defense,core,STEM,1,early_career_bachelors_plus,
+2025,HQ US Space Force,defense,core,non-STEM,7,early_career_bachelors_plus,
+2025,NASA,civil,core,STEM,247,early_career_bachelors_plus,
+2025,NASA,civil,core,non-STEM,138,early_career_bachelors_plus,
+2025,National Reconnaissance Office,intel,core,STEM,29,early_career_bachelors_plus,
+2025,National Reconnaissance Office,intel,core,non-STEM,26,early_career_bachelors_plus,
+2025,Space Development Agency,defense,core,STEM,3,early_career_bachelors_plus,
+2025,Space Development Agency,defense,core,non-STEM,10,early_career_bachelors_plus,
+2025,Space Systems Command,defense,core,STEM,36,early_career_bachelors_plus,
+2025,Space Systems Command,defense,core,non-STEM,63,early_career_bachelors_plus,
+2025,Space Training and Readiness Command,defense,core,STEM,5,early_career_bachelors_plus,
+2025,Space Training and Readiness Command,defense,core,non-STEM,7,early_career_bachelors_plus,
+2025,US Space Command (Air Force element),defense,combatant_command,STEM,9,early_career_bachelors_plus,
+2025,US Space Command (Air Force element),defense,combatant_command,non-STEM,6,early_career_bachelors_plus,
+2025,United States Space Force,defense,core,STEM,8,early_career_bachelors_plus,
+2025,United States Space Force,defense,core,non-STEM,18,early_career_bachelors_plus,
+2025,United States Space Force Forces,defense,core,STEM,19,early_career_bachelors_plus,
+2025,United States Space Force Forces,defense,core,non-STEM,12,early_career_bachelors_plus,
+2026,HQ US Space Force,defense,core,STEM,2,early_career_bachelors_plus,202609
+2026,HQ US Space Force,defense,core,non-STEM,3,early_career_bachelors_plus,202609
+2026,NASA,civil,core,STEM,61,early_career_bachelors_plus,202609
+2026,NASA,civil,core,non-STEM,220,early_career_bachelors_plus,202609
+2026,National Reconnaissance Office,intel,core,STEM,8,early_career_bachelors_plus,202609
+2026,National Reconnaissance Office,intel,core,non-STEM,5,early_career_bachelors_plus,202609
+2026,National Space Intelligence Center,defense,core,STEM,27,early_career_bachelors_plus,202609
+2026,Space Development Agency,defense,core,STEM,2,early_career_bachelors_plus,202609
+2026,Space Development Agency,defense,core,non-STEM,4,early_career_bachelors_plus,202609
+2026,Space Force Service Wide Support Activities,defense,core,STEM,1,early_career_bachelors_plus,202609
+2026,Space Force Service Wide Support Activities,defense,core,non-STEM,2,early_career_bachelors_plus,202609
+2026,Space Systems Command,defense,core,STEM,23,early_career_bachelors_plus,202609
+2026,Space Systems Command,defense,core,non-STEM,28,early_career_bachelors_plus,202609
+2026,Space Training and Readiness Command,defense,core,STEM,3,early_career_bachelors_plus,202609
+2026,Space Training and Readiness Command,defense,core,non-STEM,10,early_career_bachelors_plus,202609
+2026,US Space Command (Air Force element),defense,combatant_command,STEM,5,early_career_bachelors_plus,202609
+2026,United States Space Force,defense,core,STEM,4,early_career_bachelors_plus,202609
+2026,United States Space Force,defense,core,non-STEM,12,early_career_bachelors_plus,202609
+2026,United States Space Force Components,defense,core,STEM,1,early_career_bachelors_plus,202609
+2026,United States Space Force Components,defense,core,non-STEM,2,early_career_bachelors_plus,202609
+2026,United States Space Force Forces,defense,core,STEM,13,early_career_bachelors_plus,202609
+2026,United States Space Force Forces,defense,core,non-STEM,17,early_career_bachelors_plus,202609
+2027,HQ US Space Force,defense,core,non-STEM,1,early_career_bachelors_plus,202610
+2027,NASA,civil,core,STEM,16,early_career_bachelors_plus,202610
+2027,NASA,civil,core,non-STEM,11,early_career_bachelors_plus,202610
+2027,Space Force Service Wide Support Activities,defense,core,non-STEM,1,early_career_bachelors_plus,202610
+2027,Space Systems Command,defense,core,STEM,7,early_career_bachelors_plus,202610
+2027,Space Systems Command,defense,core,non-STEM,2,early_career_bachelors_plus,202610
+2027,Space Training and Readiness Command,defense,core,non-STEM,3,early_career_bachelors_plus,202610
+2027,US Space Command (Air Force element),defense,combatant_command,STEM,1,early_career_bachelors_plus,202610
+2027,United States Space Force,defense,core,STEM,3,early_career_bachelors_plus,202610
+2027,United States Space Force,defense,core,non-STEM,1,early_career_bachelors_plus,202610
+2027,United States Space Force Forces,defense,core,STEM,1,early_career_bachelors_plus,202610
+2027,United States Space Force Forces,defense,core,non-STEM,2,early_career_bachelors_plus,202610
+2022,United States Space Force Forces,defense,core,non-STEM,2,pathways_flagged,
+2023,NASA,civil,core,non-STEM,1,pathways_flagged,
+2023,Space Systems Command,defense,core,non-STEM,1,pathways_flagged,
+2024,NASA,civil,core,non-STEM,245,pathways_flagged,
+2024,National Reconnaissance Office,intel,core,non-STEM,62,pathways_flagged,
+2024,Space Systems Command,defense,core,STEM,1,pathways_flagged,
+2024,Space Systems Command,defense,core,non-STEM,6,pathways_flagged,
+2024,United States Space Force,defense,core,non-STEM,7,pathways_flagged,
+2024,United States Space Force Forces,defense,core,non-STEM,7,pathways_flagged,
+2025,NASA,civil,core,non-STEM,108,pathways_flagged,
+2025,National Reconnaissance Office,intel,core,non-STEM,19,pathways_flagged,
+2025,Space Systems Command,defense,core,non-STEM,1,pathways_flagged,
+2026,NASA,civil,core,non-STEM,523,pathways_flagged,202609
+2026,Space Systems Command,defense,core,non-STEM,4,pathways_flagged,202609
+2026,Space Training and Readiness Command,defense,core,non-STEM,2,pathways_flagged,202609
+2026,United States Space Force,defense,core,non-STEM,13,pathways_flagged,202609
+2026,United States Space Force Forces,defense,core,non-STEM,4,pathways_flagged,202609
+2022,United States Space Force Forces,defense,core,STEM,1,transfers_in,
+2022,United States Space Force Forces,defense,core,non-STEM,2,transfers_in,
+2023,NASA,civil,core,non-STEM,3,transfers_in,
+2024,HQ US Space Force,defense,core,STEM,1,transfers_in,
+2024,HQ US Space Force,defense,core,non-STEM,2,transfers_in,
+2024,NASA,civil,core,STEM,9,transfers_in,
+2024,NASA,civil,core,non-STEM,22,transfers_in,
+2024,Space Systems Command,defense,core,non-STEM,4,transfers_in,
+2024,Space Training and Readiness Command,defense,core,STEM,2,transfers_in,
+2024,Space Training and Readiness Command,defense,core,non-STEM,2,transfers_in,
+2024,US Space Command (Air Force element),defense,combatant_command,non-STEM,11,transfers_in,
+2024,United States Space Force,defense,core,non-STEM,15,transfers_in,
+2024,United States Space Force Forces,defense,core,STEM,1,transfers_in,
+2024,United States Space Force Forces,defense,core,non-STEM,18,transfers_in,
+2025,HQ US Space Force,defense,core,non-STEM,2,transfers_in,
+2025,NASA,civil,core,STEM,1,transfers_in,
+2025,NASA,civil,core,non-STEM,5,transfers_in,
+2025,Space Systems Command,defense,core,non-STEM,2,transfers_in,
+2025,US Space Command (Air Force element),defense,combatant_command,non-STEM,1,transfers_in,
+2025,United States Space Force,defense,core,STEM,1,transfers_in,
+2025,United States Space Force,defense,core,non-STEM,10,transfers_in,
+2025,United States Space Force Forces,defense,core,non-STEM,1,transfers_in,
+2026,HQ US Space Force,defense,core,non-STEM,1,transfers_in,202609
+2026,NASA,civil,core,STEM,2,transfers_in,202609
+2026,NASA,civil,core,non-STEM,15,transfers_in,202609
+2026,Space Systems Command,defense,core,STEM,3,transfers_in,202609
+2026,Space Systems Command,defense,core,non-STEM,20,transfers_in,202609
+2026,Space Training and Readiness Command,defense,core,non-STEM,1,transfers_in,202609
+2026,US Space Command (Air Force element),defense,combatant_command,non-STEM,2,transfers_in,202609
+2026,United States Space Force,defense,core,STEM,1,transfers_in,202609
+2026,United States Space Force,defense,core,non-STEM,5,transfers_in,202609
+2026,United States Space Force Components,defense,core,non-STEM,1,transfers_in,202609
+2026,United States Space Force Forces,defense,core,STEM,1,transfers_in,202609
+2027,NASA,civil,core,non-STEM,1,transfers_in,202610

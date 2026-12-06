@@ -1,0 +1,363 @@
+fiscal_year,period_label,pipeline,employer,sector,metric_type,value,stem_flag,space_flag,additive_group,source_id,notes
+2022,FY2022,"Service academy (any), officer gains",USAF,military,officer_gains,834,mixed,no,poprep_b30_USAF_2022,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2022,FY2022,"ROTC scholarship (any service), officer gains",USAF,military,officer_gains,877,mixed,no,poprep_b30_USAF_2022,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2022,FY2022,"ROTC non-scholarship (any service), officer gains",USAF,military,officer_gains,1056,mixed,no,poprep_b30_USAF_2022,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2022,FY2022,"OCS/OTS/PLC, officer gains",USAF,military,officer_gains,432,mixed,no,poprep_b30_USAF_2022,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2022,FY2022,"Direct appointment, officer gains",USAF,military,officer_gains,800,mixed,no,poprep_b30_USAF_2022,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2022,FY2022,"Other source, officer gains",USAF,military,officer_gains,15,mixed,no,poprep_b30_USAF_2022,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2022,FY2022,"Unknown source, officer gains",USAF,military,officer_gains,33,mixed,no,poprep_b30_USAF_2022,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2022,FY2022,"Service academy (any), officer gains",USSF,military,officer_gains,113,mixed,yes,poprep_b30_USSF_2022,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2022,FY2022,"ROTC scholarship (any service), officer gains",USSF,military,officer_gains,111,mixed,yes,poprep_b30_USSF_2022,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2022,FY2022,"ROTC non-scholarship (any service), officer gains",USSF,military,officer_gains,64,mixed,yes,poprep_b30_USSF_2022,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2022,FY2022,"OCS/OTS/PLC, officer gains",USSF,military,officer_gains,28,mixed,yes,poprep_b30_USSF_2022,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2022,FY2022,"Direct appointment, officer gains",USSF,military,officer_gains,1,mixed,yes,poprep_b30_USSF_2022,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2022,FY2022,"Other source, officer gains",USSF,military,officer_gains,0,mixed,yes,poprep_b30_USSF_2022,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2022,FY2022,"Unknown source, officer gains",USSF,military,officer_gains,2,mixed,yes,poprep_b30_USSF_2022,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2023,FY2023,"Service academy (any), officer gains",USAF,military,officer_gains,848,mixed,no,poprep_b30_USAF_2023,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2023,FY2023,"ROTC scholarship (any service), officer gains",USAF,military,officer_gains,769,mixed,no,poprep_b30_USAF_2023,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2023,FY2023,"ROTC non-scholarship (any service), officer gains",USAF,military,officer_gains,1861,mixed,no,poprep_b30_USAF_2023,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2023,FY2023,"OCS/OTS/PLC, officer gains",USAF,military,officer_gains,408,mixed,no,poprep_b30_USAF_2023,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2023,FY2023,"Direct appointment, officer gains",USAF,military,officer_gains,796,mixed,no,poprep_b30_USAF_2023,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2023,FY2023,"Other source, officer gains",USAF,military,officer_gains,37,mixed,no,poprep_b30_USAF_2023,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2023,FY2023,"Unknown source, officer gains",USAF,military,officer_gains,18,mixed,no,poprep_b30_USAF_2023,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2023,FY2023,"Service academy (any), officer gains",USSF,military,officer_gains,136,mixed,yes,poprep_b30_USSF_2023,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2023,FY2023,"ROTC scholarship (any service), officer gains",USSF,military,officer_gains,87,mixed,yes,poprep_b30_USSF_2023,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2023,FY2023,"ROTC non-scholarship (any service), officer gains",USSF,military,officer_gains,136,mixed,yes,poprep_b30_USSF_2023,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2023,FY2023,"OCS/OTS/PLC, officer gains",USSF,military,officer_gains,86,mixed,yes,poprep_b30_USSF_2023,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2023,FY2023,"Direct appointment, officer gains",USSF,military,officer_gains,1,mixed,yes,poprep_b30_USSF_2023,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2023,FY2023,"Other source, officer gains",USSF,military,officer_gains,0,mixed,yes,poprep_b30_USSF_2023,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2023,FY2023,"Unknown source, officer gains",USSF,military,officer_gains,7,mixed,yes,poprep_b30_USSF_2023,poprep_b30,Gains include transfers from other components; source = original commissioning source
+2010,FY2010,"All sources, officer gains",USAF,military,officer_gains,4569,mixed,no,poprep_d16_gains_USAF_2010,poprep_d16,D-16 total
+2011,FY2011,"All sources, officer gains",USAF,military,officer_gains,4491,mixed,no,poprep_d16_gains_USAF_2011,poprep_d16,D-16 total
+2012,FY2012,"All sources, officer gains",USAF,military,officer_gains,4603,mixed,no,poprep_d16_gains_USAF_2012,poprep_d16,D-16 total
+2013,FY2013,"All sources, officer gains",USAF,military,officer_gains,4152,mixed,no,poprep_d16_gains_USAF_2013,poprep_d16,D-16 total
+2014,FY2014,"All sources, officer gains",USAF,military,officer_gains,4182,mixed,no,poprep_d16_gains_USAF_2014,poprep_d16,D-16 total
+2015,FY2015,"All sources, officer gains",USAF,military,officer_gains,4318,mixed,no,poprep_d16_gains_USAF_2015,poprep_d16,D-16 total
+2016,FY2016,"All sources, officer gains",USAF,military,officer_gains,4188,mixed,no,poprep_d16_gains_USAF_2016,poprep_d16,D-16 total
+2017,FY2017,"All sources, officer gains",USAF,military,officer_gains,4518,mixed,no,poprep_d16_gains_USAF_2017,poprep_d16,D-16 total
+2018,FY2018,"All sources, officer gains",USAF,military,officer_gains,4992,mixed,no,poprep_d16_gains_USAF_2018,poprep_d16,D-16 total
+2019,FY2019,"All sources, officer gains",USAF,military,officer_gains,4755,mixed,no,poprep_d16_gains_USAF_2019,poprep_d16,D-16 total
+2020,FY2020,"All sources, officer gains",USAF,military,officer_gains,4242,mixed,no,poprep_d16_gains_USAF_2020,poprep_d16,D-16 total
+2021,FY2021,"All sources, officer gains",USAF,military,officer_gains,4283,mixed,no,poprep_d16_gains_USAF_2021,poprep_d16,D-16 total
+2022,FY2022,"All sources, officer gains",USAF,military,officer_gains,4047,mixed,no,poprep_d16_gains_USAF_2022,poprep_d16,D-16 total
+2022,FY2022,"All sources, officer gains",USSF,military,officer_gains,319,mixed,yes,poprep_d16_gains_USSF_2022,poprep_d16,D-16 total
+2023,FY2023,"All sources, officer gains",USAF,military,officer_gains,4737,mixed,no,poprep_d16_gains_USAF_2023,poprep_d16,D-16 total; FY2023 counts only most recent accession
+2023,FY2023,"All sources, officer gains",USSF,military,officer_gains,453,mixed,yes,poprep_d16_gains_USSF_2023,poprep_d16,D-16 total; FY2023 counts only most recent accession
+2010,FY2010,"All sources, officer corps (end of FY)",USAF,military,officer_corps_stock,66201,mixed,no,poprep_d16_corps_USAF_2010,poprep_d16,D-16 total
+2011,FY2011,"All sources, officer corps (end of FY)",USAF,military,officer_corps_stock,65478,mixed,no,poprep_d16_corps_USAF_2011,poprep_d16,D-16 total
+2012,FY2012,"All sources, officer corps (end of FY)",USAF,military,officer_corps_stock,65012,mixed,no,poprep_d16_corps_USAF_2012,poprep_d16,D-16 total
+2013,FY2013,"All sources, officer corps (end of FY)",USAF,military,officer_corps_stock,64798,mixed,no,poprep_d16_corps_USAF_2013,poprep_d16,D-16 total
+2014,FY2014,"All sources, officer corps (end of FY)",USAF,military,officer_corps_stock,62349,mixed,no,poprep_d16_corps_USAF_2014,poprep_d16,D-16 total
+2015,FY2015,"All sources, officer corps (end of FY)",USAF,military,officer_corps_stock,61004,mixed,no,poprep_d16_corps_USAF_2015,poprep_d16,D-16 total
+2016,FY2016,"All sources, officer corps (end of FY)",USAF,military,officer_corps_stock,60961,mixed,no,poprep_d16_corps_USAF_2016,poprep_d16,D-16 total
+2017,FY2017,"All sources, officer corps (end of FY)",USAF,military,officer_corps_stock,61597,mixed,no,poprep_d16_corps_USAF_2017,poprep_d16,D-16 total
+2018,FY2018,"All sources, officer corps (end of FY)",USAF,military,officer_corps_stock,62640,mixed,no,poprep_d16_corps_USAF_2018,poprep_d16,D-16 total
+2019,FY2019,"All sources, officer corps (end of FY)",USAF,military,officer_corps_stock,63902,mixed,no,poprep_d16_corps_USAF_2019,poprep_d16,D-16 total
+2020,FY2020,"All sources, officer corps (end of FY)",USAF,military,officer_corps_stock,64245,mixed,no,poprep_d16_corps_USAF_2020,poprep_d16,D-16 total
+2021,FY2021,"All sources, officer corps (end of FY)",USAF,military,officer_corps_stock,64077,mixed,no,poprep_d16_corps_USAF_2021,poprep_d16,D-16 total
+2022,FY2022,"All sources, officer corps (end of FY)",USAF,military,officer_corps_stock,60743,mixed,no,poprep_d16_corps_USAF_2022,poprep_d16,D-16 total
+2022,FY2022,"All sources, officer corps (end of FY)",USSF,military,officer_corps_stock,4198,mixed,yes,poprep_d16_corps_USSF_2022,poprep_d16,D-16 total
+2023,FY2023,"All sources, officer corps (end of FY)",USAF,military,officer_corps_stock,60744,mixed,no,poprep_d16_corps_USAF_2023,poprep_d16,D-16 total; FY2023 counts only most recent accession
+2023,FY2023,"All sources, officer corps (end of FY)",USSF,military,officer_corps_stock,4424,mixed,yes,poprep_d16_corps_USSF_2023,poprep_d16,D-16 total; FY2023 counts only most recent accession
+2022,FY2022,Civil service new hires (all),NASA,civilian,hires,2,STEM,core,civ_entry_envelope_NASA_2022,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2022,FY2022,Civil service new hires (all),NASA,civilian,hires,1,non-STEM,core,civ_entry_envelope_NASA_2022,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2022,FY2022,Civil service new hires (all),United States Space Force Forces,civilian,hires,2,non-STEM,core,civ_entry_envelope_United States Space Force Forces_2022,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2023,FY2023,Civil service new hires (all),NASA,civilian,hires,16,STEM,core,civ_entry_envelope_NASA_2023,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2023,FY2023,Civil service new hires (all),NASA,civilian,hires,28,non-STEM,core,civ_entry_envelope_NASA_2023,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2023,FY2023,Civil service new hires (all),Space Systems Command,civilian,hires,1,non-STEM,core,civ_entry_envelope_Space Systems Command_2023,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2023,FY2023,Civil service new hires (all),United States Space Force,civilian,hires,1,non-STEM,core,civ_entry_envelope_United States Space Force_2023,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2023,FY2023,Civil service new hires (all),United States Space Force Forces,civilian,hires,3,STEM,core,civ_entry_envelope_United States Space Force Forces_2023,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2024,FY2024,Civil service new hires (all),HQ US Space Force,civilian,hires,13,STEM,core,civ_entry_envelope_HQ US Space Force_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),HQ US Space Force,civilian,hires,25,non-STEM,core,civ_entry_envelope_HQ US Space Force_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),NASA,civilian,hires,485,STEM,core,civ_entry_envelope_NASA_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),NASA,civilian,hires,645,non-STEM,core,civ_entry_envelope_NASA_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),National Reconnaissance Office,civilian,hires,92,STEM,core,civ_entry_envelope_National Reconnaissance Office_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),National Reconnaissance Office,civilian,hires,155,non-STEM,core,civ_entry_envelope_National Reconnaissance Office_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),Space Development Agency,civilian,hires,11,STEM,core,civ_entry_envelope_Space Development Agency_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),Space Development Agency,civilian,hires,25,non-STEM,core,civ_entry_envelope_Space Development Agency_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),Space Systems Command,civilian,hires,131,STEM,core,civ_entry_envelope_Space Systems Command_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),Space Systems Command,civilian,hires,155,non-STEM,core,civ_entry_envelope_Space Systems Command_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),Space Training and Readiness Command,civilian,hires,10,STEM,core,civ_entry_envelope_Space Training and Readiness Command_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),Space Training and Readiness Command,civilian,hires,34,non-STEM,core,civ_entry_envelope_Space Training and Readiness Command_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),US Space Command (Air Force element),civilian,hires,34,STEM,combatant_command,civ_entry_envelope_US Space Command (Air Force element)_2024,opm_fwd,tier=combatant_command
+2024,FY2024,Civil service new hires (all),US Space Command (Air Force element),civilian,hires,93,non-STEM,combatant_command,civ_entry_envelope_US Space Command (Air Force element)_2024,opm_fwd,tier=combatant_command
+2024,FY2024,Civil service new hires (all),United States Space Force,civilian,hires,32,STEM,core,civ_entry_envelope_United States Space Force_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),United States Space Force,civilian,hires,293,non-STEM,core,civ_entry_envelope_United States Space Force_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),United States Space Force Components,civilian,hires,1,non-STEM,core,civ_entry_envelope_United States Space Force Components_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),United States Space Force Forces,civilian,hires,92,STEM,core,civ_entry_envelope_United States Space Force Forces_2024,opm_fwd,tier=core
+2024,FY2024,Civil service new hires (all),United States Space Force Forces,civilian,hires,141,non-STEM,core,civ_entry_envelope_United States Space Force Forces_2024,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),HQ US Space Force,civilian,hires,6,STEM,core,civ_entry_envelope_HQ US Space Force_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),HQ US Space Force,civilian,hires,25,non-STEM,core,civ_entry_envelope_HQ US Space Force_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),NASA,civilian,hires,309,STEM,core,civ_entry_envelope_NASA_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),NASA,civilian,hires,288,non-STEM,core,civ_entry_envelope_NASA_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),National Reconnaissance Office,civilian,hires,45,STEM,core,civ_entry_envelope_National Reconnaissance Office_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),National Reconnaissance Office,civilian,hires,63,non-STEM,core,civ_entry_envelope_National Reconnaissance Office_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),Space Development Agency,civilian,hires,5,STEM,core,civ_entry_envelope_Space Development Agency_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),Space Development Agency,civilian,hires,18,non-STEM,core,civ_entry_envelope_Space Development Agency_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),Space Force Service Wide Support Activities,civilian,hires,2,non-STEM,core,civ_entry_envelope_Space Force Service Wide Support Activities_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),Space Systems Command,civilian,hires,51,STEM,core,civ_entry_envelope_Space Systems Command_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),Space Systems Command,civilian,hires,123,non-STEM,core,civ_entry_envelope_Space Systems Command_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),Space Training and Readiness Command,civilian,hires,12,STEM,core,civ_entry_envelope_Space Training and Readiness Command_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),Space Training and Readiness Command,civilian,hires,27,non-STEM,core,civ_entry_envelope_Space Training and Readiness Command_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),US Space Command (Air Force element),civilian,hires,25,STEM,combatant_command,civ_entry_envelope_US Space Command (Air Force element)_2025,opm_fwd,tier=combatant_command
+2025,FY2025,Civil service new hires (all),US Space Command (Air Force element),civilian,hires,71,non-STEM,combatant_command,civ_entry_envelope_US Space Command (Air Force element)_2025,opm_fwd,tier=combatant_command
+2025,FY2025,Civil service new hires (all),United States Space Force,civilian,hires,11,STEM,core,civ_entry_envelope_United States Space Force_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),United States Space Force,civilian,hires,160,non-STEM,core,civ_entry_envelope_United States Space Force_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),United States Space Force Components,civilian,hires,2,STEM,core,civ_entry_envelope_United States Space Force Components_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),United States Space Force Components,civilian,hires,4,non-STEM,core,civ_entry_envelope_United States Space Force Components_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),United States Space Force Forces,civilian,hires,34,STEM,core,civ_entry_envelope_United States Space Force Forces_2025,opm_fwd,tier=core
+2025,FY2025,Civil service new hires (all),United States Space Force Forces,civilian,hires,57,non-STEM,core,civ_entry_envelope_United States Space Force Forces_2025,opm_fwd,tier=core
+2026,FY2026,Civil service new hires (all),HQ US Space Force,civilian,hires,5,STEM,core,civ_entry_envelope_HQ US Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),HQ US Space Force,civilian,hires,26,non-STEM,core,civ_entry_envelope_HQ US Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),NASA,civilian,hires,3195,STEM,core,civ_entry_envelope_NASA_2026,opm_fwd,tier=core
+2026,FY2026,Civil service new hires (all),NASA,civilian,hires,1579,non-STEM,core,civ_entry_envelope_NASA_2026,opm_fwd,tier=core
+2026,FY2026,Civil service new hires (all),National Reconnaissance Office,civilian,hires,57,STEM,core,civ_entry_envelope_National Reconnaissance Office_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),National Reconnaissance Office,civilian,hires,33,non-STEM,core,civ_entry_envelope_National Reconnaissance Office_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),National Space Intelligence Center,civilian,hires,44,STEM,core,civ_entry_envelope_National Space Intelligence Center_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),National Space Intelligence Center,civilian,hires,5,non-STEM,core,civ_entry_envelope_National Space Intelligence Center_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),Space Development Agency,civilian,hires,8,STEM,core,civ_entry_envelope_Space Development Agency_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),Space Development Agency,civilian,hires,20,non-STEM,core,civ_entry_envelope_Space Development Agency_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),Space Force Service Wide Support Activities,civilian,hires,2,STEM,core,civ_entry_envelope_Space Force Service Wide Support Activities_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),Space Force Service Wide Support Activities,civilian,hires,3,non-STEM,core,civ_entry_envelope_Space Force Service Wide Support Activities_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),Space Systems Command,civilian,hires,68,STEM,core,civ_entry_envelope_Space Systems Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),Space Systems Command,civilian,hires,137,non-STEM,core,civ_entry_envelope_Space Systems Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),Space Training and Readiness Command,civilian,hires,15,STEM,core,civ_entry_envelope_Space Training and Readiness Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),Space Training and Readiness Command,civilian,hires,77,non-STEM,core,civ_entry_envelope_Space Training and Readiness Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),US Space Command (Air Force element),civilian,hires,8,STEM,combatant_command,civ_entry_envelope_US Space Command (Air Force element)_2026,opm_fwd,OPM known issue months: 202609; tier=combatant_command
+2026,FY2026,Civil service new hires (all),US Space Command (Air Force element),civilian,hires,35,non-STEM,combatant_command,civ_entry_envelope_US Space Command (Air Force element)_2026,opm_fwd,OPM known issue months: 202609; tier=combatant_command
+2026,FY2026,Civil service new hires (all),United States Space Force,civilian,hires,17,STEM,core,civ_entry_envelope_United States Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),United States Space Force,civilian,hires,200,non-STEM,core,civ_entry_envelope_United States Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),United States Space Force Components,civilian,hires,2,STEM,core,civ_entry_envelope_United States Space Force Components_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),United States Space Force Components,civilian,hires,11,non-STEM,core,civ_entry_envelope_United States Space Force Components_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),United States Space Force Forces,civilian,hires,51,STEM,core,civ_entry_envelope_United States Space Force Forces_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service new hires (all),United States Space Force Forces,civilian,hires,100,non-STEM,core,civ_entry_envelope_United States Space Force Forces_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2027,FY2027,Civil service new hires (all),HQ US Space Force,civilian,hires,5,non-STEM,core,civ_entry_envelope_HQ US Space Force_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service new hires (all),NASA,civilian,hires,436,STEM,core,civ_entry_envelope_NASA_2027,opm_fwd,tier=core
+2027,FY2027,Civil service new hires (all),NASA,civilian,hires,157,non-STEM,core,civ_entry_envelope_NASA_2027,opm_fwd,tier=core
+2027,FY2027,Civil service new hires (all),National Reconnaissance Office,civilian,hires,1,STEM,core,civ_entry_envelope_National Reconnaissance Office_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service new hires (all),National Reconnaissance Office,civilian,hires,2,non-STEM,core,civ_entry_envelope_National Reconnaissance Office_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service new hires (all),National Space Intelligence Center,civilian,hires,1,STEM,core,civ_entry_envelope_National Space Intelligence Center_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service new hires (all),Space Development Agency,civilian,hires,1,STEM,core,civ_entry_envelope_Space Development Agency_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service new hires (all),Space Force Service Wide Support Activities,civilian,hires,5,non-STEM,core,civ_entry_envelope_Space Force Service Wide Support Activities_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service new hires (all),Space Systems Command,civilian,hires,13,STEM,core,civ_entry_envelope_Space Systems Command_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service new hires (all),Space Systems Command,civilian,hires,20,non-STEM,core,civ_entry_envelope_Space Systems Command_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service new hires (all),Space Training and Readiness Command,civilian,hires,1,STEM,core,civ_entry_envelope_Space Training and Readiness Command_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service new hires (all),Space Training and Readiness Command,civilian,hires,11,non-STEM,core,civ_entry_envelope_Space Training and Readiness Command_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service new hires (all),US Space Command (Air Force element),civilian,hires,1,STEM,combatant_command,civ_entry_envelope_US Space Command (Air Force element)_2027,opm_fwd,OPM known issue months: 202610; tier=combatant_command
+2027,FY2027,Civil service new hires (all),US Space Command (Air Force element),civilian,hires,8,non-STEM,combatant_command,civ_entry_envelope_US Space Command (Air Force element)_2027,opm_fwd,OPM known issue months: 202610; tier=combatant_command
+2027,FY2027,Civil service new hires (all),United States Space Force,civilian,hires,3,STEM,core,civ_entry_envelope_United States Space Force_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service new hires (all),United States Space Force,civilian,hires,32,non-STEM,core,civ_entry_envelope_United States Space Force_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service new hires (all),United States Space Force Components,civilian,hires,1,STEM,core,civ_entry_envelope_United States Space Force Components_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service new hires (all),United States Space Force Components,civilian,hires,4,non-STEM,core,civ_entry_envelope_United States Space Force Components_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service new hires (all),United States Space Force Forces,civilian,hires,4,STEM,core,civ_entry_envelope_United States Space Force Forces_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service new hires (all),United States Space Force Forces,civilian,hires,19,non-STEM,core,civ_entry_envelope_United States Space Force Forces_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2022,FY2022,Civil service early-career new hires (<=1 yr service),NASA,civilian,hires,1,non-STEM,core,civ_subset_of_new_hires_NASA_2022,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2022,FY2022,Civil service early-career new hires (<=1 yr service),United States Space Force Forces,civilian,hires,2,non-STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2022,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2023,FY2023,Civil service early-career new hires (<=1 yr service),NASA,civilian,hires,6,STEM,core,civ_subset_of_new_hires_NASA_2023,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2023,FY2023,Civil service early-career new hires (<=1 yr service),NASA,civilian,hires,10,non-STEM,core,civ_subset_of_new_hires_NASA_2023,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2023,FY2023,Civil service early-career new hires (<=1 yr service),Space Systems Command,civilian,hires,1,non-STEM,core,civ_subset_of_new_hires_Space Systems Command_2023,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2023,FY2023,Civil service early-career new hires (<=1 yr service),United States Space Force,civilian,hires,1,non-STEM,core,civ_subset_of_new_hires_United States Space Force_2023,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2023,FY2023,Civil service early-career new hires (<=1 yr service),United States Space Force Forces,civilian,hires,2,STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2023,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),HQ US Space Force,civilian,hires,11,STEM,core,civ_subset_of_new_hires_HQ US Space Force_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),HQ US Space Force,civilian,hires,12,non-STEM,core,civ_subset_of_new_hires_HQ US Space Force_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),NASA,civilian,hires,411,STEM,core,civ_subset_of_new_hires_NASA_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),NASA,civilian,hires,520,non-STEM,core,civ_subset_of_new_hires_NASA_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),National Reconnaissance Office,civilian,hires,72,STEM,core,civ_subset_of_new_hires_National Reconnaissance Office_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),National Reconnaissance Office,civilian,hires,127,non-STEM,core,civ_subset_of_new_hires_National Reconnaissance Office_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),Space Development Agency,civilian,hires,8,STEM,core,civ_subset_of_new_hires_Space Development Agency_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),Space Development Agency,civilian,hires,15,non-STEM,core,civ_subset_of_new_hires_Space Development Agency_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),Space Systems Command,civilian,hires,105,STEM,core,civ_subset_of_new_hires_Space Systems Command_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),Space Systems Command,civilian,hires,102,non-STEM,core,civ_subset_of_new_hires_Space Systems Command_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),Space Training and Readiness Command,civilian,hires,8,STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),Space Training and Readiness Command,civilian,hires,21,non-STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),US Space Command (Air Force element),civilian,hires,21,STEM,combatant_command,civ_subset_of_new_hires_US Space Command (Air Force element)_2024,opm_fwd,tier=combatant_command
+2024,FY2024,Civil service early-career new hires (<=1 yr service),US Space Command (Air Force element),civilian,hires,71,non-STEM,combatant_command,civ_subset_of_new_hires_US Space Command (Air Force element)_2024,opm_fwd,tier=combatant_command
+2024,FY2024,Civil service early-career new hires (<=1 yr service),United States Space Force,civilian,hires,26,STEM,core,civ_subset_of_new_hires_United States Space Force_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),United States Space Force,civilian,hires,229,non-STEM,core,civ_subset_of_new_hires_United States Space Force_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),United States Space Force Components,civilian,hires,1,non-STEM,core,civ_subset_of_new_hires_United States Space Force Components_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),United States Space Force Forces,civilian,hires,74,STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2024,opm_fwd,tier=core
+2024,FY2024,Civil service early-career new hires (<=1 yr service),United States Space Force Forces,civilian,hires,105,non-STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2024,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),HQ US Space Force,civilian,hires,1,STEM,core,civ_subset_of_new_hires_HQ US Space Force_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),HQ US Space Force,civilian,hires,11,non-STEM,core,civ_subset_of_new_hires_HQ US Space Force_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),NASA,civilian,hires,259,STEM,core,civ_subset_of_new_hires_NASA_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),NASA,civilian,hires,234,non-STEM,core,civ_subset_of_new_hires_NASA_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),National Reconnaissance Office,civilian,hires,32,STEM,core,civ_subset_of_new_hires_National Reconnaissance Office_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),National Reconnaissance Office,civilian,hires,45,non-STEM,core,civ_subset_of_new_hires_National Reconnaissance Office_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),Space Development Agency,civilian,hires,3,STEM,core,civ_subset_of_new_hires_Space Development Agency_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),Space Development Agency,civilian,hires,13,non-STEM,core,civ_subset_of_new_hires_Space Development Agency_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),Space Systems Command,civilian,hires,38,STEM,core,civ_subset_of_new_hires_Space Systems Command_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),Space Systems Command,civilian,hires,83,non-STEM,core,civ_subset_of_new_hires_Space Systems Command_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),Space Training and Readiness Command,civilian,hires,6,STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),Space Training and Readiness Command,civilian,hires,13,non-STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),US Space Command (Air Force element),civilian,hires,17,STEM,combatant_command,civ_subset_of_new_hires_US Space Command (Air Force element)_2025,opm_fwd,tier=combatant_command
+2025,FY2025,Civil service early-career new hires (<=1 yr service),US Space Command (Air Force element),civilian,hires,38,non-STEM,combatant_command,civ_subset_of_new_hires_US Space Command (Air Force element)_2025,opm_fwd,tier=combatant_command
+2025,FY2025,Civil service early-career new hires (<=1 yr service),United States Space Force,civilian,hires,8,STEM,core,civ_subset_of_new_hires_United States Space Force_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),United States Space Force,civilian,hires,108,non-STEM,core,civ_subset_of_new_hires_United States Space Force_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),United States Space Force Components,civilian,hires,1,STEM,core,civ_subset_of_new_hires_United States Space Force Components_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),United States Space Force Components,civilian,hires,1,non-STEM,core,civ_subset_of_new_hires_United States Space Force Components_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),United States Space Force Forces,civilian,hires,25,STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2025,opm_fwd,tier=core
+2025,FY2025,Civil service early-career new hires (<=1 yr service),United States Space Force Forces,civilian,hires,35,non-STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2025,opm_fwd,tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),HQ US Space Force,civilian,hires,2,STEM,core,civ_subset_of_new_hires_HQ US Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),HQ US Space Force,civilian,hires,5,non-STEM,core,civ_subset_of_new_hires_HQ US Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),NASA,civilian,hires,304,STEM,core,civ_subset_of_new_hires_NASA_2026,opm_fwd,tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),NASA,civilian,hires,662,non-STEM,core,civ_subset_of_new_hires_NASA_2026,opm_fwd,tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),National Reconnaissance Office,civilian,hires,8,STEM,core,civ_subset_of_new_hires_National Reconnaissance Office_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),National Reconnaissance Office,civilian,hires,8,non-STEM,core,civ_subset_of_new_hires_National Reconnaissance Office_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),National Space Intelligence Center,civilian,hires,29,STEM,core,civ_subset_of_new_hires_National Space Intelligence Center_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),Space Development Agency,civilian,hires,2,STEM,core,civ_subset_of_new_hires_Space Development Agency_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),Space Development Agency,civilian,hires,5,non-STEM,core,civ_subset_of_new_hires_Space Development Agency_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),Space Force Service Wide Support Activities,civilian,hires,1,STEM,core,civ_subset_of_new_hires_Space Force Service Wide Support Activities_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),Space Force Service Wide Support Activities,civilian,hires,2,non-STEM,core,civ_subset_of_new_hires_Space Force Service Wide Support Activities_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),Space Systems Command,civilian,hires,33,STEM,core,civ_subset_of_new_hires_Space Systems Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),Space Systems Command,civilian,hires,65,non-STEM,core,civ_subset_of_new_hires_Space Systems Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),Space Training and Readiness Command,civilian,hires,5,STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),Space Training and Readiness Command,civilian,hires,22,non-STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),US Space Command (Air Force element),civilian,hires,6,STEM,combatant_command,civ_subset_of_new_hires_US Space Command (Air Force element)_2026,opm_fwd,OPM known issue months: 202609; tier=combatant_command
+2026,FY2026,Civil service early-career new hires (<=1 yr service),US Space Command (Air Force element),civilian,hires,10,non-STEM,combatant_command,civ_subset_of_new_hires_US Space Command (Air Force element)_2026,opm_fwd,OPM known issue months: 202609; tier=combatant_command
+2026,FY2026,Civil service early-career new hires (<=1 yr service),United States Space Force,civilian,hires,6,STEM,core,civ_subset_of_new_hires_United States Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),United States Space Force,civilian,hires,98,non-STEM,core,civ_subset_of_new_hires_United States Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),United States Space Force Components,civilian,hires,1,STEM,core,civ_subset_of_new_hires_United States Space Force Components_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),United States Space Force Components,civilian,hires,5,non-STEM,core,civ_subset_of_new_hires_United States Space Force Components_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),United States Space Force Forces,civilian,hires,21,STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service early-career new hires (<=1 yr service),United States Space Force Forces,civilian,hires,43,non-STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2027,FY2027,Civil service early-career new hires (<=1 yr service),HQ US Space Force,civilian,hires,2,non-STEM,core,civ_subset_of_new_hires_HQ US Space Force_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service early-career new hires (<=1 yr service),NASA,civilian,hires,54,STEM,core,civ_subset_of_new_hires_NASA_2027,opm_fwd,tier=core
+2027,FY2027,Civil service early-career new hires (<=1 yr service),NASA,civilian,hires,28,non-STEM,core,civ_subset_of_new_hires_NASA_2027,opm_fwd,tier=core
+2027,FY2027,Civil service early-career new hires (<=1 yr service),Space Force Service Wide Support Activities,civilian,hires,3,non-STEM,core,civ_subset_of_new_hires_Space Force Service Wide Support Activities_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service early-career new hires (<=1 yr service),Space Systems Command,civilian,hires,8,STEM,core,civ_subset_of_new_hires_Space Systems Command_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service early-career new hires (<=1 yr service),Space Systems Command,civilian,hires,6,non-STEM,core,civ_subset_of_new_hires_Space Systems Command_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service early-career new hires (<=1 yr service),Space Training and Readiness Command,civilian,hires,1,STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service early-career new hires (<=1 yr service),Space Training and Readiness Command,civilian,hires,4,non-STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service early-career new hires (<=1 yr service),US Space Command (Air Force element),civilian,hires,1,STEM,combatant_command,civ_subset_of_new_hires_US Space Command (Air Force element)_2027,opm_fwd,OPM known issue months: 202610; tier=combatant_command
+2027,FY2027,Civil service early-career new hires (<=1 yr service),US Space Command (Air Force element),civilian,hires,3,non-STEM,combatant_command,civ_subset_of_new_hires_US Space Command (Air Force element)_2027,opm_fwd,OPM known issue months: 202610; tier=combatant_command
+2027,FY2027,Civil service early-career new hires (<=1 yr service),United States Space Force,civilian,hires,3,STEM,core,civ_subset_of_new_hires_United States Space Force_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service early-career new hires (<=1 yr service),United States Space Force,civilian,hires,16,non-STEM,core,civ_subset_of_new_hires_United States Space Force_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service early-career new hires (<=1 yr service),United States Space Force Components,civilian,hires,3,non-STEM,core,civ_subset_of_new_hires_United States Space Force Components_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service early-career new hires (<=1 yr service),United States Space Force Forces,civilian,hires,2,STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,Civil service early-career new hires (<=1 yr service),United States Space Force Forces,civilian,hires,5,non-STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2022,FY2022,"Civil service early-career new hires, bachelor's+",NASA,civilian,hires,1,non-STEM,core,civ_subset_of_new_hires_NASA_2022,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2022,FY2022,"Civil service early-career new hires, bachelor's+",United States Space Force Forces,civilian,hires,1,non-STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2022,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2023,FY2023,"Civil service early-career new hires, bachelor's+",NASA,civilian,hires,5,STEM,core,civ_subset_of_new_hires_NASA_2023,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2023,FY2023,"Civil service early-career new hires, bachelor's+",NASA,civilian,hires,5,non-STEM,core,civ_subset_of_new_hires_NASA_2023,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",HQ US Space Force,civilian,hires,6,STEM,core,civ_subset_of_new_hires_HQ US Space Force_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",HQ US Space Force,civilian,hires,6,non-STEM,core,civ_subset_of_new_hires_HQ US Space Force_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",NASA,civilian,hires,392,STEM,core,civ_subset_of_new_hires_NASA_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",NASA,civilian,hires,277,non-STEM,core,civ_subset_of_new_hires_NASA_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",National Reconnaissance Office,civilian,hires,63,STEM,core,civ_subset_of_new_hires_National Reconnaissance Office_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",National Reconnaissance Office,civilian,hires,59,non-STEM,core,civ_subset_of_new_hires_National Reconnaissance Office_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",Space Development Agency,civilian,hires,7,STEM,core,civ_subset_of_new_hires_Space Development Agency_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",Space Development Agency,civilian,hires,14,non-STEM,core,civ_subset_of_new_hires_Space Development Agency_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",Space Systems Command,civilian,hires,96,STEM,core,civ_subset_of_new_hires_Space Systems Command_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",Space Systems Command,civilian,hires,47,non-STEM,core,civ_subset_of_new_hires_Space Systems Command_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",Space Training and Readiness Command,civilian,hires,8,STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",Space Training and Readiness Command,civilian,hires,13,non-STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",US Space Command (Air Force element),civilian,hires,8,STEM,combatant_command,civ_subset_of_new_hires_US Space Command (Air Force element)_2024,opm_fwd,tier=combatant_command
+2024,FY2024,"Civil service early-career new hires, bachelor's+",US Space Command (Air Force element),civilian,hires,16,non-STEM,combatant_command,civ_subset_of_new_hires_US Space Command (Air Force element)_2024,opm_fwd,tier=combatant_command
+2024,FY2024,"Civil service early-career new hires, bachelor's+",United States Space Force,civilian,hires,21,STEM,core,civ_subset_of_new_hires_United States Space Force_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",United States Space Force,civilian,hires,25,non-STEM,core,civ_subset_of_new_hires_United States Space Force_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",United States Space Force Components,civilian,hires,1,non-STEM,core,civ_subset_of_new_hires_United States Space Force Components_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",United States Space Force Forces,civilian,hires,45,STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2024,opm_fwd,tier=core
+2024,FY2024,"Civil service early-career new hires, bachelor's+",United States Space Force Forces,civilian,hires,29,non-STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2024,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",HQ US Space Force,civilian,hires,1,STEM,core,civ_subset_of_new_hires_HQ US Space Force_2025,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",HQ US Space Force,civilian,hires,7,non-STEM,core,civ_subset_of_new_hires_HQ US Space Force_2025,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",NASA,civilian,hires,247,STEM,core,civ_subset_of_new_hires_NASA_2025,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",NASA,civilian,hires,138,non-STEM,core,civ_subset_of_new_hires_NASA_2025,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",National Reconnaissance Office,civilian,hires,29,STEM,core,civ_subset_of_new_hires_National Reconnaissance Office_2025,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",National Reconnaissance Office,civilian,hires,26,non-STEM,core,civ_subset_of_new_hires_National Reconnaissance Office_2025,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",Space Development Agency,civilian,hires,3,STEM,core,civ_subset_of_new_hires_Space Development Agency_2025,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",Space Development Agency,civilian,hires,10,non-STEM,core,civ_subset_of_new_hires_Space Development Agency_2025,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",Space Systems Command,civilian,hires,36,STEM,core,civ_subset_of_new_hires_Space Systems Command_2025,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",Space Systems Command,civilian,hires,63,non-STEM,core,civ_subset_of_new_hires_Space Systems Command_2025,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",Space Training and Readiness Command,civilian,hires,5,STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2025,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",Space Training and Readiness Command,civilian,hires,7,non-STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2025,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",US Space Command (Air Force element),civilian,hires,9,STEM,combatant_command,civ_subset_of_new_hires_US Space Command (Air Force element)_2025,opm_fwd,tier=combatant_command
+2025,FY2025,"Civil service early-career new hires, bachelor's+",US Space Command (Air Force element),civilian,hires,6,non-STEM,combatant_command,civ_subset_of_new_hires_US Space Command (Air Force element)_2025,opm_fwd,tier=combatant_command
+2025,FY2025,"Civil service early-career new hires, bachelor's+",United States Space Force,civilian,hires,8,STEM,core,civ_subset_of_new_hires_United States Space Force_2025,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",United States Space Force,civilian,hires,18,non-STEM,core,civ_subset_of_new_hires_United States Space Force_2025,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",United States Space Force Forces,civilian,hires,19,STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2025,opm_fwd,tier=core
+2025,FY2025,"Civil service early-career new hires, bachelor's+",United States Space Force Forces,civilian,hires,12,non-STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2025,opm_fwd,tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",HQ US Space Force,civilian,hires,2,STEM,core,civ_subset_of_new_hires_HQ US Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",HQ US Space Force,civilian,hires,3,non-STEM,core,civ_subset_of_new_hires_HQ US Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",NASA,civilian,hires,61,STEM,core,civ_subset_of_new_hires_NASA_2026,opm_fwd,tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",NASA,civilian,hires,220,non-STEM,core,civ_subset_of_new_hires_NASA_2026,opm_fwd,tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",National Reconnaissance Office,civilian,hires,8,STEM,core,civ_subset_of_new_hires_National Reconnaissance Office_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",National Reconnaissance Office,civilian,hires,5,non-STEM,core,civ_subset_of_new_hires_National Reconnaissance Office_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",National Space Intelligence Center,civilian,hires,27,STEM,core,civ_subset_of_new_hires_National Space Intelligence Center_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",Space Development Agency,civilian,hires,2,STEM,core,civ_subset_of_new_hires_Space Development Agency_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",Space Development Agency,civilian,hires,4,non-STEM,core,civ_subset_of_new_hires_Space Development Agency_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",Space Force Service Wide Support Activities,civilian,hires,1,STEM,core,civ_subset_of_new_hires_Space Force Service Wide Support Activities_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",Space Force Service Wide Support Activities,civilian,hires,2,non-STEM,core,civ_subset_of_new_hires_Space Force Service Wide Support Activities_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",Space Systems Command,civilian,hires,23,STEM,core,civ_subset_of_new_hires_Space Systems Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",Space Systems Command,civilian,hires,28,non-STEM,core,civ_subset_of_new_hires_Space Systems Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",Space Training and Readiness Command,civilian,hires,3,STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",Space Training and Readiness Command,civilian,hires,10,non-STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",US Space Command (Air Force element),civilian,hires,5,STEM,combatant_command,civ_subset_of_new_hires_US Space Command (Air Force element)_2026,opm_fwd,OPM known issue months: 202609; tier=combatant_command
+2026,FY2026,"Civil service early-career new hires, bachelor's+",United States Space Force,civilian,hires,4,STEM,core,civ_subset_of_new_hires_United States Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",United States Space Force,civilian,hires,12,non-STEM,core,civ_subset_of_new_hires_United States Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",United States Space Force Components,civilian,hires,1,STEM,core,civ_subset_of_new_hires_United States Space Force Components_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",United States Space Force Components,civilian,hires,2,non-STEM,core,civ_subset_of_new_hires_United States Space Force Components_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",United States Space Force Forces,civilian,hires,13,STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,"Civil service early-career new hires, bachelor's+",United States Space Force Forces,civilian,hires,17,non-STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2027,FY2027,"Civil service early-career new hires, bachelor's+",HQ US Space Force,civilian,hires,1,non-STEM,core,civ_subset_of_new_hires_HQ US Space Force_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,"Civil service early-career new hires, bachelor's+",NASA,civilian,hires,16,STEM,core,civ_subset_of_new_hires_NASA_2027,opm_fwd,tier=core
+2027,FY2027,"Civil service early-career new hires, bachelor's+",NASA,civilian,hires,11,non-STEM,core,civ_subset_of_new_hires_NASA_2027,opm_fwd,tier=core
+2027,FY2027,"Civil service early-career new hires, bachelor's+",Space Force Service Wide Support Activities,civilian,hires,1,non-STEM,core,civ_subset_of_new_hires_Space Force Service Wide Support Activities_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,"Civil service early-career new hires, bachelor's+",Space Systems Command,civilian,hires,7,STEM,core,civ_subset_of_new_hires_Space Systems Command_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,"Civil service early-career new hires, bachelor's+",Space Systems Command,civilian,hires,2,non-STEM,core,civ_subset_of_new_hires_Space Systems Command_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,"Civil service early-career new hires, bachelor's+",Space Training and Readiness Command,civilian,hires,3,non-STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,"Civil service early-career new hires, bachelor's+",US Space Command (Air Force element),civilian,hires,1,STEM,combatant_command,civ_subset_of_new_hires_US Space Command (Air Force element)_2027,opm_fwd,OPM known issue months: 202610; tier=combatant_command
+2027,FY2027,"Civil service early-career new hires, bachelor's+",United States Space Force,civilian,hires,3,STEM,core,civ_subset_of_new_hires_United States Space Force_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,"Civil service early-career new hires, bachelor's+",United States Space Force,civilian,hires,1,non-STEM,core,civ_subset_of_new_hires_United States Space Force_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,"Civil service early-career new hires, bachelor's+",United States Space Force Forces,civilian,hires,1,STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2027,FY2027,"Civil service early-career new hires, bachelor's+",United States Space Force Forces,civilian,hires,2,non-STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2027,opm_fwd,OPM known issue months: 202610; tier=core
+2022,FY2022,Pathways-flagged civil service entrants,United States Space Force Forces,civilian,hires,2,non-STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2022,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2023,FY2023,Pathways-flagged civil service entrants,NASA,civilian,hires,1,non-STEM,core,civ_subset_of_new_hires_NASA_2023,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2023,FY2023,Pathways-flagged civil service entrants,Space Systems Command,civilian,hires,1,non-STEM,core,civ_subset_of_new_hires_Space Systems Command_2023,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2024,FY2024,Pathways-flagged civil service entrants,NASA,civilian,hires,245,non-STEM,core,civ_subset_of_new_hires_NASA_2024,opm_fwd,tier=core
+2024,FY2024,Pathways-flagged civil service entrants,National Reconnaissance Office,civilian,hires,62,non-STEM,core,civ_subset_of_new_hires_National Reconnaissance Office_2024,opm_fwd,tier=core
+2024,FY2024,Pathways-flagged civil service entrants,Space Systems Command,civilian,hires,1,STEM,core,civ_subset_of_new_hires_Space Systems Command_2024,opm_fwd,tier=core
+2024,FY2024,Pathways-flagged civil service entrants,Space Systems Command,civilian,hires,6,non-STEM,core,civ_subset_of_new_hires_Space Systems Command_2024,opm_fwd,tier=core
+2024,FY2024,Pathways-flagged civil service entrants,United States Space Force,civilian,hires,7,non-STEM,core,civ_subset_of_new_hires_United States Space Force_2024,opm_fwd,tier=core
+2024,FY2024,Pathways-flagged civil service entrants,United States Space Force Forces,civilian,hires,7,non-STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2024,opm_fwd,tier=core
+2025,FY2025,Pathways-flagged civil service entrants,NASA,civilian,hires,108,non-STEM,core,civ_subset_of_new_hires_NASA_2025,opm_fwd,tier=core
+2025,FY2025,Pathways-flagged civil service entrants,National Reconnaissance Office,civilian,hires,19,non-STEM,core,civ_subset_of_new_hires_National Reconnaissance Office_2025,opm_fwd,tier=core
+2025,FY2025,Pathways-flagged civil service entrants,Space Systems Command,civilian,hires,1,non-STEM,core,civ_subset_of_new_hires_Space Systems Command_2025,opm_fwd,tier=core
+2026,FY2026,Pathways-flagged civil service entrants,NASA,civilian,hires,523,non-STEM,core,civ_subset_of_new_hires_NASA_2026,opm_fwd,tier=core
+2026,FY2026,Pathways-flagged civil service entrants,Space Systems Command,civilian,hires,4,non-STEM,core,civ_subset_of_new_hires_Space Systems Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Pathways-flagged civil service entrants,Space Training and Readiness Command,civilian,hires,2,non-STEM,core,civ_subset_of_new_hires_Space Training and Readiness Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Pathways-flagged civil service entrants,United States Space Force,civilian,hires,13,non-STEM,core,civ_subset_of_new_hires_United States Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Pathways-flagged civil service entrants,United States Space Force Forces,civilian,hires,4,non-STEM,core,civ_subset_of_new_hires_United States Space Force Forces_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2022,FY2022,Civil service transfers in (from other agencies),United States Space Force Forces,civilian,transfers_in,1,STEM,core,civ_transfers_not_additive_United States Space Force Forces_2022,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2022,FY2022,Civil service transfers in (from other agencies),United States Space Force Forces,civilian,transfers_in,2,non-STEM,core,civ_transfers_not_additive_United States Space Force Forces_2022,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2023,FY2023,Civil service transfers in (from other agencies),NASA,civilian,transfers_in,3,non-STEM,core,civ_transfers_not_additive_NASA_2023,opm_fwd,missing OPM monthly files: no file coverage; tier=core
+2024,FY2024,Civil service transfers in (from other agencies),HQ US Space Force,civilian,transfers_in,1,STEM,core,civ_transfers_not_additive_HQ US Space Force_2024,opm_fwd,tier=core
+2024,FY2024,Civil service transfers in (from other agencies),HQ US Space Force,civilian,transfers_in,2,non-STEM,core,civ_transfers_not_additive_HQ US Space Force_2024,opm_fwd,tier=core
+2024,FY2024,Civil service transfers in (from other agencies),NASA,civilian,transfers_in,9,STEM,core,civ_transfers_not_additive_NASA_2024,opm_fwd,tier=core
+2024,FY2024,Civil service transfers in (from other agencies),NASA,civilian,transfers_in,22,non-STEM,core,civ_transfers_not_additive_NASA_2024,opm_fwd,tier=core
+2024,FY2024,Civil service transfers in (from other agencies),Space Systems Command,civilian,transfers_in,4,non-STEM,core,civ_transfers_not_additive_Space Systems Command_2024,opm_fwd,tier=core
+2024,FY2024,Civil service transfers in (from other agencies),Space Training and Readiness Command,civilian,transfers_in,2,STEM,core,civ_transfers_not_additive_Space Training and Readiness Command_2024,opm_fwd,tier=core
+2024,FY2024,Civil service transfers in (from other agencies),Space Training and Readiness Command,civilian,transfers_in,2,non-STEM,core,civ_transfers_not_additive_Space Training and Readiness Command_2024,opm_fwd,tier=core
+2024,FY2024,Civil service transfers in (from other agencies),US Space Command (Air Force element),civilian,transfers_in,11,non-STEM,combatant_command,civ_transfers_not_additive_US Space Command (Air Force element)_2024,opm_fwd,tier=combatant_command
+2024,FY2024,Civil service transfers in (from other agencies),United States Space Force,civilian,transfers_in,15,non-STEM,core,civ_transfers_not_additive_United States Space Force_2024,opm_fwd,tier=core
+2024,FY2024,Civil service transfers in (from other agencies),United States Space Force Forces,civilian,transfers_in,1,STEM,core,civ_transfers_not_additive_United States Space Force Forces_2024,opm_fwd,tier=core
+2024,FY2024,Civil service transfers in (from other agencies),United States Space Force Forces,civilian,transfers_in,18,non-STEM,core,civ_transfers_not_additive_United States Space Force Forces_2024,opm_fwd,tier=core
+2025,FY2025,Civil service transfers in (from other agencies),HQ US Space Force,civilian,transfers_in,2,non-STEM,core,civ_transfers_not_additive_HQ US Space Force_2025,opm_fwd,tier=core
+2025,FY2025,Civil service transfers in (from other agencies),NASA,civilian,transfers_in,1,STEM,core,civ_transfers_not_additive_NASA_2025,opm_fwd,tier=core
+2025,FY2025,Civil service transfers in (from other agencies),NASA,civilian,transfers_in,5,non-STEM,core,civ_transfers_not_additive_NASA_2025,opm_fwd,tier=core
+2025,FY2025,Civil service transfers in (from other agencies),Space Systems Command,civilian,transfers_in,2,non-STEM,core,civ_transfers_not_additive_Space Systems Command_2025,opm_fwd,tier=core
+2025,FY2025,Civil service transfers in (from other agencies),US Space Command (Air Force element),civilian,transfers_in,1,non-STEM,combatant_command,civ_transfers_not_additive_US Space Command (Air Force element)_2025,opm_fwd,tier=combatant_command
+2025,FY2025,Civil service transfers in (from other agencies),United States Space Force,civilian,transfers_in,1,STEM,core,civ_transfers_not_additive_United States Space Force_2025,opm_fwd,tier=core
+2025,FY2025,Civil service transfers in (from other agencies),United States Space Force,civilian,transfers_in,10,non-STEM,core,civ_transfers_not_additive_United States Space Force_2025,opm_fwd,tier=core
+2025,FY2025,Civil service transfers in (from other agencies),United States Space Force Forces,civilian,transfers_in,1,non-STEM,core,civ_transfers_not_additive_United States Space Force Forces_2025,opm_fwd,tier=core
+2026,FY2026,Civil service transfers in (from other agencies),HQ US Space Force,civilian,transfers_in,1,non-STEM,core,civ_transfers_not_additive_HQ US Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service transfers in (from other agencies),NASA,civilian,transfers_in,2,STEM,core,civ_transfers_not_additive_NASA_2026,opm_fwd,tier=core
+2026,FY2026,Civil service transfers in (from other agencies),NASA,civilian,transfers_in,15,non-STEM,core,civ_transfers_not_additive_NASA_2026,opm_fwd,tier=core
+2026,FY2026,Civil service transfers in (from other agencies),Space Systems Command,civilian,transfers_in,3,STEM,core,civ_transfers_not_additive_Space Systems Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service transfers in (from other agencies),Space Systems Command,civilian,transfers_in,20,non-STEM,core,civ_transfers_not_additive_Space Systems Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service transfers in (from other agencies),Space Training and Readiness Command,civilian,transfers_in,1,non-STEM,core,civ_transfers_not_additive_Space Training and Readiness Command_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service transfers in (from other agencies),US Space Command (Air Force element),civilian,transfers_in,2,non-STEM,combatant_command,civ_transfers_not_additive_US Space Command (Air Force element)_2026,opm_fwd,OPM known issue months: 202609; tier=combatant_command
+2026,FY2026,Civil service transfers in (from other agencies),United States Space Force,civilian,transfers_in,1,STEM,core,civ_transfers_not_additive_United States Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service transfers in (from other agencies),United States Space Force,civilian,transfers_in,5,non-STEM,core,civ_transfers_not_additive_United States Space Force_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service transfers in (from other agencies),United States Space Force Components,civilian,transfers_in,1,non-STEM,core,civ_transfers_not_additive_United States Space Force Components_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2026,FY2026,Civil service transfers in (from other agencies),United States Space Force Forces,civilian,transfers_in,1,STEM,core,civ_transfers_not_additive_United States Space Force Forces_2026,opm_fwd,OPM known issue months: 202609; tier=core
+2027,FY2027,Civil service transfers in (from other agencies),NASA,civilian,transfers_in,1,non-STEM,core,civ_transfers_not_additive_NASA_2027,opm_fwd,tier=core

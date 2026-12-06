@@ -1,0 +1,311 @@
+
+====================================================================================================
+STEP 1  Projected workforce growth (BLS Employment Projections 2025-35)
+====================================================================================================
+Definitions
+  Economy = all 831 detailed occupations in the file.
+  STEM    = SOC major groups 15 (computer/math), 17 (architecture/engineering), 19 (life/physical/social science).
+  Space   = the 27 unique SOC codes behind the 51 SpaceNexus space-industry roles (data_prep/space_roles.py). These are
+            ALL-INDUSTRY occupation totals, not space-sector headcount, and include non-STEM occupations.
+  Growth is employment-weighted: sum(2035) / sum(2025) - 1 over the occupations in each set.
+
+Occupations in file: 831; space SOC codes found: 27 of 27
+
+Growth, 2025-2035 (jobs in thousands):
+                       jobs_2025_k  jobs_2035_k  pct_growth  cagr_pct  n_occupations
+Space-industry roles       8114.8       8817.3        8.66      0.83           27.0
+STEM (SOC 15/17/19)        9812.5      10520.7        7.22      0.70          105.0
+Overall economy          170267.2     176184.5        3.48      0.34          831.0
+
+Space-role groups (a SOC code can appear in more than one group):
+                                jobs_2025_k  jobs_2035_k  pct_growth  cagr_pct  n_occupations
+Manufacturing and technicians       1448.0       1513.9        4.55      0.45            6.0
+Executive                            934.1        984.8        5.43      0.53            3.0
+Mission operations                   301.2        320.4        6.37      0.62            3.0
+Business and program                3269.4       3506.3        7.25      0.70            7.0
+Engineering                         2619.1       2869.3        9.55      0.92            7.0
+Emerging roles                       261.6        307.8       17.66      1.64            2.0
+Science and research                 431.2        542.3       25.77      2.32            7.0
+
+BLS growth rates carried into Step 4 (CAGR 2025-35): low 0.34%, base 0.83%, high 2.32%  (low = whole economy, base = space roles, high = fastest group: Science and research)
+
+====================================================================================================
+STEP 2  Current entry pathways into federal space roles (SUPPLY)
+====================================================================================================
+Sources
+  Civilians: OPM Federal Workforce Data accessions (monthly files, Oct 2023 - Oct 2026), de-duplicated across overlapping
+             files, tagged to space organizations with space_org_map.csv (NASA, Space Force units, NRO, US Space Command
+             civilians). OPM has no 'entry-level' flag, so entry is proxied by early-career new hires (<= 1 year of
+             creditable federal service), which excludes experienced or bulk-onboarded hires (e.g. NASA's mid-2026 spike).
+             NASA Pathways interns are counted, not subtracted (paid internship, not scholarship-for-service).
+  Military:  DoD Population Representation (PopRep) Table B-30, officer gains by commissioning source; only FY2022 and
+             FY2023 report Space Force. 'Gains' include transfers from other components, so they overstate new commissions.
+  Scope:     federal civilian and uniformed roles only; no contractors or FFRDCs.
+
+--- Dataset build log (output/qa_report.txt) ---
+PopRep B-30 parsed: Appendix_B._Active_Component_Enlisted_Accessions__Enlisted_Force__Officer_Accessions__and_Officer_Corps_Tables.pdf -> FY[2022]
+PopRep B-30 parsed: Appendix_B_Active_Component_Enlisted_Accessions__Enlisted_Force__Officer_Accessions__and_Officer_Corps_Tables.pdf -> FY[2023]
+PopRep D-16 parsed: Table D-16. Active Component Commissioned Officer Gains and Corps by Service, FYs 1973–2023.pdf -> FY1973-2023
+OPM accessions files: 37
+OPM rows before cross-file dedup: 629,768; after: 625,332; dropped as duplicates: 4,436
+
+File coverage by fiscal year (monthly files you have vs expected):
+ fiscal_year  months_expected  months_have_file missing_months
+        2024               12                12               
+        2025               12                12               
+        2026               12                12               
+        2027                1                 1               
+
+Wrote 362 rows to output/space_entry_pipelines.csv
+
+Civilian entry by definition, all space organizations (rows are NESTED subsets or alternative flows; do not sum):
+ fiscal_year                                         2024  2025  2026
+pipeline                                                            
+Civil service early-career new hires (<=1 yr se...  1939   971  1343
+Civil service early-career new hires, bachelor's+   1133   644   453
+Civil service new hires (all)                       2467  1338  5698
+Civil service transfers in (from other agencies)      87    23    52
+Pathways-flagged civil service entrants              328   128   546
+
+Early-career civilian new hires by organization group:
+ org_group    NASA  NRO  Space Force civilians  US Space Command
+fiscal_year                                                    
+2024          931  199                    717                92
+2025          493   77                    346                55
+2026          966   16                    345                16
+
+Early-career civilian new hires by STEM category:
+ stem_flag    STEM  non-STEM
+fiscal_year                
+2024          736      1203
+2025          390       581
+2026          418       925
+
+Space Force officer gains by commissioning source (PopRep B-30):
+ fiscal_year                                        2022  2023
+pipeline                                                     
+Direct appointment, officer gains                     1     1
+OCS/OTS/PLC, officer gains                           28    86
+Other source, officer gains                           0     0
+ROTC non-scholarship (any service), officer gains    64   136
+ROTC scholarship (any service), officer gains       111    87
+Service academy (any), officer gains                113   136
+Unknown source, officer gains                         2     7
+
+====================================================================================================
+STEP 3  Workforce size and attrition, measured from OPM (DEMAND side inputs)
+====================================================================================================
+Method
+  Attrition rate = separations in the fiscal year / average of the September headcount snapshots that bracket it
+  (FY2025 uses Sep 2024 + Sep 2025; FY2026 uses Sep 2025 + Sep 2026; FY2024 uses Sep 2024 only).
+  'Excluding one-off' removes early-out retirements, reductions in force, deferred-resignation (DRP) separations and mass
+  transfers, which are one-time 2025-26 workforce actions rather than steady-state turnover. Low/base/high = min/mean/max
+  of the FY2024-26 excluding-one-off rates. FY2026 is provisional (DoD Sept 2026 data incomplete).
+  Officer attrition is NOT measured (OPM covers civilians only); rates in gap_model.ASSUMPTIONS.
+
+Measured separations, headcount and rates by organization and fiscal year:
+                                   space_org  fiscal_year  separations_all  separations_ex_oneoff  stock_used  stock_points  rate_all  rate_ex_oneoff  retirement_share  quit_share
+                          HQ US Space Force         2024               35                     35         251             1     0.139           0.139             0.229       0.229
+                          HQ US Space Force         2025               48                     27         259             2     0.185           0.104             0.208       0.417
+                          HQ US Space Force         2026               13                     12         272             2     0.048           0.044             0.231       0.462
+                                       NASA         2024             1190                   1190       18150             1     0.066           0.066             0.594       0.217
+                                       NASA         2025             1626                   1182       17832             2     0.091           0.066             0.514       0.378
+                                       NASA         2026             3747                    687       17333             2     0.216           0.040             0.680       0.292
+             National Reconnaissance Office         2024              134                    134        1141             1     0.117           0.117             0.142       0.254
+             National Reconnaissance Office         2025              199                    111         974             2     0.204           0.114             0.296       0.317
+             National Reconnaissance Office         2026               68                     66         966             2     0.070           0.068             0.309       0.279
+         National Space Intelligence Center         2025               10                      5         306             1     0.033           0.016             0.300       0.600
+         National Space Intelligence Center         2026                9                      9         336             2     0.027           0.027             0.222       0.667
+                   Space Development Agency         2024                9                      9         113             1     0.080           0.080             0.222       0.444
+                   Space Development Agency         2025               24                     20          78             2     0.308           0.256             0.125       0.583
+                   Space Development Agency         2026                8                      8          90             2     0.089           0.089             0.250       0.125
+Space Force Service Wide Support Activities         2025                7                      2          46             1     0.152           0.043             0.429       0.571
+Space Force Service Wide Support Activities         2026                3                      3          56             2     0.053           0.053             0.000       1.000
+                      Space Systems Command         2024              234                    232        2743             1     0.085           0.085             0.453       0.248
+                      Space Systems Command         2025              474                    179        2792             2     0.170           0.064             0.428       0.504
+                      Space Systems Command         2026              175                    124        2746             2     0.064           0.045             0.611       0.314
+       Space Training and Readiness Command         2024               17                     17         251             1     0.068           0.068             0.294       0.529
+       Space Training and Readiness Command         2025               37                     15         258             2     0.144           0.058             0.324       0.622
+       Space Training and Readiness Command         2026               31                     19         322             2     0.096           0.059             0.548       0.355
+       US Space Command (Air Force element)         2024               56                     56         545             1     0.103           0.103             0.161       0.429
+       US Space Command (Air Force element)         2025              118                     68         588             2     0.201           0.116             0.195       0.669
+       US Space Command (Air Force element)         2026               65                     63         580             2     0.112           0.109             0.231       0.538
+                  United States Space Force         2024              315                    315        2412             1     0.131           0.131             0.314       0.406
+                  United States Space Force         2025              402                    242        2384             2     0.169           0.102             0.371       0.498
+                  United States Space Force         2026              194                    149        2262             2     0.086           0.066             0.505       0.397
+       United States Space Force Components         2024                5                      5          57             1     0.088           0.088             0.800       0.200
+       United States Space Force Components         2025                8                      5          62             2     0.130           0.081             0.500       0.375
+       United States Space Force Components         2026                4                      4          77             2     0.052           0.052             0.000       1.000
+           United States Space Force Forces         2024              143                    143        1876             1     0.076           0.076             0.427       0.343
+           United States Space Force Forces         2025              219                    134        1654             2     0.132           0.081             0.393       0.489
+           United States Space Force Forces         2026              139                     98        1375             2     0.101           0.071             0.453       0.453
+
+Pooled attrition by employer, excluding one-off actions:
+ fiscal_year        2024   2025   2026
+Space Force       0.098  0.080  0.057
+NASA              0.066  0.066  0.040
+NRO               0.117  0.114  0.068
+US Space Command  0.103  0.116  0.109
+
+Attrition cases used (annual rate; low / base / high): {'Space Force': (0.057, 0.078, 0.098), 'NASA': (0.04, 0.057, 0.066), 'NRO': (0.068, 0.1, 0.117), 'US Space Command': (0.103, 0.109, 0.116)}
+
+Civilian headcount at each September snapshot:
+           Space Force   NASA   NRO  US Space Command
+Sep 2024         7703  18150  1141               545
+Sep 2025         7622  17514   807               630
+Sep 2026         7453  17152  1125               531
+
+====================================================================================================
+STEP 4  Gap between need and supply, and what a Space Academy would close (SCENARIOS, not forecasts)
+====================================================================================================
+Assumptions (gap_model.ASSUMPTIONS):
+  years: [2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035]
+  force_growth_total: 10000
+  mil_growth_window: (2027, 2031)
+  officer_share_of_growth: 0.3143976493633692
+  civ_stock_goal: 12500
+  civ_growth_window: (2027, 2031)
+  officer_attrition: {'low': 0.03, 'base': 0.05, 'high': 0.08}
+  civ_baseline_fys: (2024, 2025)
+  academy_first_intake: 2028
+  academy_program_years: 4
+  academy_ramp: {2028: 0.25, 2029: 0.5, 2030: 0.75, 2031: 1.0}
+  academy_class_sizes: [200, 500, 1000]
+  academy_completion: 0.89
+  academy_yields: [1.0]
+  academy_base_size: 500
+  academy_base_yield: 1.0
+
+Logic
+  Space Force: required entrants(t) = planned growth(t) + attrition x stock(t); gap = max(0, required - baseline supply).
+  Other employers (NASA, NRO, US Space Command civilians): growth follows the BLS rates above applied to the measured
+  Sept 2025 headcount; attrition is each employer's own measured rate.
+  Baseline supply is held flat at the recent average (officers: latest PopRep year; civilians: FY2024-25 average).
+  Only the early-career, bachelor's+ share of civilian hiring counts as addressable by an Academy.
+  Academy output(t) = intake(t - 4) x completion rate x share entering federal space roles; no graduates before 2032.
+
+Baseline supply held flat: Space Force officers 453/yr (FY2023 gains); Space Force civilians 750/yr, of which 34% early-career bachelor's+.
+Officer corps at start: 4424 (PopRep D-16, FY2023; latest public year).
+Space Force civilian headcount at start (Sept 2025): 7622; goal 12,500.
+
+Space Force demand and gap, base case:
+  year  officer_required  officer_gap  civ_required  civ_gap_all  civ_gap_addressable  total_gap_addressable
+ 2026             221.0          0.0         597.0          0.0                  0.0                    0.0
+ 2027             850.0        397.0        1572.0        822.0                278.0                  675.0
+ 2028             881.0        428.0        1649.0        899.0                304.0                  732.0
+ 2029             913.0        460.0        1725.0        975.0                330.0                  789.0
+ 2030             944.0        491.0        1802.0       1052.0                355.0                  847.0
+ 2031             976.0        523.0        1878.0       1128.0                381.0                  904.0
+ 2032             378.0          0.0         979.0        229.0                 77.0                   77.0
+ 2033             378.0          0.0         979.0        229.0                 77.0                   77.0
+ 2034             378.0          0.0         979.0        229.0                 77.0                   77.0
+ 2035             378.0          0.0         979.0        229.0                 77.0                   77.0
+
+Other employers, base case:
+            group  year   stock  required  baseline  gap_all  gap_addressable
+            NASA  2026 17660.0    1157.0     864.0    293.0            179.0
+            NASA  2027 17807.0    1166.0     864.0    303.0            185.0
+            NASA  2028 17956.0    1176.0     864.0    313.0            191.0
+            NASA  2029 18105.0    1186.0     864.0    322.0            197.0
+            NASA  2030 18256.0    1196.0     864.0    332.0            203.0
+            NASA  2031 18409.0    1206.0     864.0    342.0            209.0
+            NASA  2032 18562.0    1216.0     864.0    352.0            215.0
+            NASA  2033 18717.0    1226.0     864.0    362.0            221.0
+            NASA  2034 18873.0    1236.0     864.0    373.0            227.0
+            NASA  2035 19030.0    1246.0     864.0    383.0            234.0
+             NRO  2026   814.0      88.0     178.0      0.0              0.0
+             NRO  2027   821.0      89.0     178.0      0.0              0.0
+             NRO  2028   827.0      90.0     178.0      0.0              0.0
+             NRO  2029   834.0      90.0     178.0      0.0              0.0
+             NRO  2030   841.0      91.0     178.0      0.0              0.0
+             NRO  2031   848.0      92.0     178.0      0.0              0.0
+             NRO  2032   855.0      93.0     178.0      0.0              0.0
+             NRO  2033   862.0      93.0     178.0      0.0              0.0
+             NRO  2034   870.0      94.0     178.0      0.0              0.0
+             NRO  2035   877.0      95.0     178.0      0.0              0.0
+US Space Command  2026   635.0      75.0     112.0      0.0              0.0
+US Space Command  2027   641.0      75.0     112.0      0.0              0.0
+US Space Command  2028   646.0      76.0     112.0      0.0              0.0
+US Space Command  2029   651.0      76.0     112.0      0.0              0.0
+US Space Command  2030   657.0      77.0     112.0      0.0              0.0
+US Space Command  2031   662.0      78.0     112.0      0.0              0.0
+US Space Command  2032   668.0      78.0     112.0      0.0              0.0
+US Space Command  2033   673.0      79.0     112.0      0.0              0.0
+US Space Command  2034   679.0      80.0     112.0      0.0              0.0
+US Space Command  2035   685.0      80.0     112.0      0.0              0.0
+
+Total annual addressable gap, all federal space (rows = year):
+         low    base    high
+year                       
+2026    0.0   179.0   452.0
+2027  530.0   860.0  1333.0
+2028  568.0   923.0  1439.0
+2029  605.0   986.0  1545.0
+2030  643.0  1050.0  1652.0
+2031  680.0  1113.0  1760.0
+2032    0.0   292.0   909.0
+2033    0.0   299.0   935.0
+2034    0.0   305.0   962.0
+2035    0.0   311.0   989.0
+
+Academy (target class 500, 100% enter space roles) vs cumulative FY2026-35 gap:
+             scope case  cumulative_gap_2026_35  gap_during_growth_window  academy_output_during_growth_window  gap_closed  pct_of_cumulative_gap_closed  surplus_output
+      space_force  low                    3027                      3027                                    0           0                           0.0            1112
+      space_force base                    4257                      3947                                    0         309                           7.3             803
+      space_force high                    6375                      5121                                    0         961                          15.1             152
+all_federal_space  low                    3027                      3027                                    0           0                           0.0            1112
+all_federal_space base                    6317                      4932                                    0         950                          15.0             163
+all_federal_space high                   11978                      7730                                    0        1112                           9.3               0
+
+Sensitivity: % of cumulative gap closed, all federal space, base case:
+ yield_       1.0
+class_size      
+200          7.0
+500         15.0
+1000        18.0
+
+First possible graduating class: 2032 (intake 2028 + 4-year program); the Space Force growth window (2027-2031) is largely over by then.
+
+Gap construction, base case (Space Force officers):
+  year  officer_replacement  officer_growth  officer_required  officer_baseline  officer_gap
+ 2026                221.0             0.0             221.0             453.0          0.0
+ 2027                221.0           629.0             850.0             453.0        397.0
+ 2028                253.0           629.0             881.0             453.0        428.0
+ 2029                284.0           629.0             913.0             453.0        460.0
+ 2030                316.0           629.0             944.0             453.0        491.0
+ 2031                347.0           629.0             976.0             453.0        523.0
+ 2032                378.0             0.0             378.0             453.0          0.0
+ 2033                378.0             0.0             378.0             453.0          0.0
+ 2034                378.0             0.0             378.0             453.0          0.0
+ 2035                378.0             0.0             378.0             453.0          0.0
+
+Gap construction, base case (Space Force civilians, all hires; x addressable share for the Academy-addressable gap):
+  year  civ_replacement  civ_growth  civ_required  civ_baseline  civ_gap_all
+ 2026            597.0         0.0         597.0         750.0          0.0
+ 2027            597.0       976.0        1572.0         750.0        822.0
+ 2028            673.0       976.0        1649.0         750.0        899.0
+ 2029            750.0       976.0        1725.0         750.0        975.0
+ 2030            826.0       976.0        1802.0         750.0       1052.0
+ 2031            902.0       976.0        1878.0         750.0       1128.0
+ 2032            979.0         0.0         979.0         750.0        229.0
+ 2033            979.0         0.0         979.0         750.0        229.0
+ 2034            979.0         0.0         979.0         750.0        229.0
+ 2035            979.0         0.0         979.0         750.0        229.0
+
+Gap construction, base case (NASA civilians):
+  year  replacement_need  growth_need  required  baseline  gap_all
+ 2026            1009.0        147.0    1157.0     864.0    293.0
+ 2027            1018.0        148.0    1166.0     864.0    303.0
+ 2028            1026.0        150.0    1176.0     864.0    313.0
+ 2029            1035.0        151.0    1186.0     864.0    322.0
+ 2030            1044.0        152.0    1196.0     864.0    332.0
+ 2031            1052.0        153.0    1206.0     864.0    342.0
+ 2032            1061.0        155.0    1216.0     864.0    352.0
+ 2033            1070.0        156.0    1226.0     864.0    362.0
+ 2034            1079.0        157.0    1236.0     864.0    373.0
+ 2035            1088.0        159.0    1246.0     864.0    383.0
+
+====================================================================================================
+DONE
+====================================================================================================
+Tables: output/*.csv   Figures: output/figures/*.png   Log: output/analysis_log.txt

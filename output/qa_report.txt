@@ -1,0 +1,14 @@
+PopRep B-30 parsed: Appendix_B._Active_Component_Enlisted_Accessions__Enlisted_Force__Officer_Accessions__and_Officer_Corps_Tables.pdf -> FY[2022]
+PopRep B-30 parsed: Appendix_B_Active_Component_Enlisted_Accessions__Enlisted_Force__Officer_Accessions__and_Officer_Corps_Tables.pdf -> FY[2023]
+PopRep D-16 parsed: Table D-16. Active Component Commissioned Officer Gains and Corps by Service, FYs 1973–2023.pdf -> FY1973-2023
+OPM accessions files: 37
+OPM rows before cross-file dedup: 629,768; after: 625,332; dropped as duplicates: 4,436
+
+File coverage by fiscal year (monthly files you have vs expected):
+ fiscal_year  months_expected  months_have_file missing_months
+        2024               12                12               
+        2025               12                12               
+        2026               12                12               
+        2027                1                 1               
+
+Wrote 362 rows to output/space_entry_pipelines.csv
